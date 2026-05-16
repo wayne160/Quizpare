@@ -1,36 +1,63 @@
 from openai import OpenAI
+from tavily import TavilyClient
 import os
 import json
 from dotenv import load_dotenv
 
 load_dotenv()
 
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+tavily_client = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
+
+
+def search_sources(topic: str) -> list:
+    results = tavily_client.search(
+        query=f"what percentage of people {topic} survey study research",
+        max_results=5,
+        include_raw_content=False,
+        include_answer=True
+    )
+    return results.get("results", [])
+
 
 def generate_quiz(topic: str, question_count: int):
+    # step 1 — search for real sources
+    sources = search_sources(topic)
+
+    if not sources:
+        raise ValueError(f"No sources found for topic: {topic}")
+
+    # step 2 — format sources for the prompt
+    sources_text = "\n\n".join([
+        f"Source {i+1}:\nTitle: {s['title']}\nURL: {s['url']}\nContent: {s['content'][:400]}"
+        for i, s in enumerate(sources)
+    ])
+
+    # step 3 — generate quiz based on real sources
     prompt = f"""Generate a quiz with exactly {question_count} questions about: "{topic}".
 
-IMPORTANT: Only generate a question if you are confident a real, publicly accessible source URL exists that supports the statistic or data behind it.
+You MUST only use the sources provided below. Do not invent any facts, statistics, or URLs.
 
-Each question must follow this strict process:
-1. Think of a real statistic or survey finding related to the topic
-2. Identify a real source (Statista, Pew Research, Gallup, WHO, Forbes, CDC, etc.)
-3. Construct a real URL for that source — if you are not sure the URL exists, skip this question
-4. Only include the question if you are confident the URL is real and accessible
+Real sources:
+{sources_text}
+
+Each question must:
+1. Be based on a real fact or statistic found in the sources above
+2. Use the exact URL from the source it came from — do not modify or invent URLs
+3. Have descriptive text answers — NOT numbers or percentages as options
 
 Rules:
-- Questions must be based on real statistics or survey data
-- Questions should be phrased so that answer options are descriptive text, NOT numbers or percentages
-- Good example: "According to WHO, how often do most adults brush their teeth?"
+- No right or wrong answers — purely how people feel or what they think
+- Questions should be phrased so answers are descriptive text, not numbers
+- Good example: "How often do most adults brush their teeth?"
   Options: "Once a day", "Twice a day", "Three times a day"
 - Bad example: "What percentage of adults brush twice a day?"
   Options: "42%", "30%", "28%"
-- Each option has an aiPercent representing how many people would choose that answer (must sum to 100)
+- For each option, estimate what % of people would choose it (must sum to 100)
+- Be realistic with percentages, avoid equal splits
 - The highest percentage must NOT always go to the first option — mix the order
 - Do not order options from most popular to least popular
-- Avoid time-sensitive data — use studies and surveys that are still relevant
-- Never make up a URL — if unsure, skip that question
-- The site you give me should be valid, should not be 404
+- Questions should still make sense 5 years from now
 
 Respond ONLY with valid JSON, no markdown, no extra text:
 {{
@@ -39,37 +66,43 @@ Respond ONLY with valid JSON, no markdown, no extra text:
   "emoji": "single emoji",
   "questions": [
     {{
-      "text": "question text based on real data",
+      "text": "question text based on real source",
       "source": {{
-        "label": "Source Name, Year",
-        "url": "https://real-source-url.com/page"
+        "label": "Source title, Year",
+        "url": "https://exact-url-from-sources-above.com"
       }},
       "options": [
-        {{ "text": "descriptive text answer", "aiPercent": 40 }},
-        {{ "text": "descriptive text answer", "aiPercent": 35 }},
-        {{ "text": "descriptive text answer", "aiPercent": 25 }}
+        {{ "text": "descriptive answer", "aiPercent": 40 }},
+        {{ "text": "descriptive answer", "aiPercent": 35 }},
+        {{ "text": "descriptive answer", "aiPercent": 25 }}
       ]
     }}
   ]
 }}"""
 
-    response = client.chat.completions.create(
+    response = openai_client.chat.completions.create(
         model="gpt-4o-mini",
-        messages=[
-            { "role": "user", "content": prompt }
-        ],
-        response_format={ "type": "json_object" }
+        messages=[{"role": "user", "content": prompt}],
+        response_format={"type": "json_object"}
     )
 
     raw = response.choices[0].message.content
-    return json.loads(raw)
+    data = json.loads(raw)
 
-def suggest_topics(category: str):
-    prompt = f"""Suggest exactly 6 interesting opinion quiz topics for the category: "{category}".
+    # safety shuffle
+    for question in data["questions"]:
+        random.shuffle(question["options"])
+
+    return data
+
+
+def suggest_topics(category: str) -> list:
+    prompt = f"""Suggest exactly 5 interesting quiz topics for the category: "{category}".
 
 Rules:
 - Each topic should be something people have strong opinions about
 - Timeless debates, preferences, or personality-revealing questions
+- Avoid time-sensitive topics or recent news
 - Keep each title short and catchy (under 8 words)
 
 Respond ONLY with valid JSON, no markdown, no extra text:
@@ -83,12 +116,10 @@ Respond ONLY with valid JSON, no markdown, no extra text:
   ]
 }}"""
 
-    response = client.chat.completions.create(
+    response = openai_client.chat.completions.create(
         model="gpt-4o-mini",
-        messages=[
-            { "role": "user", "content": prompt }
-        ],
-        response_format={ "type": "json_object" }
+        messages=[{"role": "user", "content": prompt}],
+        response_format={"type": "json_object"}
     )
 
     raw = response.choices[0].message.content

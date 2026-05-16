@@ -1,11 +1,33 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import Categories from '../components/Categories'
 
+type Quiz = {
+  id: string
+  emoji: string
+  title: string
+  description: string
+  category: string
+  questions: unknown[]
+}
+
 function Home() {
+  const navigate = useNavigate()
   const [topic, setTopic] = useState('')
   const [loading, setLoading] = useState(false)
-  const navigate = useNavigate()
+  const [activeCat, setActiveCat] = useState<string | null>(null)
+  const [activeCatLabel, setActiveCatLabel] = useState('')
+  const [quizzes, setQuizzes] = useState<Quiz[]>([])
+  const quizGridRef = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    setQuizzes([])
+    if (!activeCat) return
+    quizGridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    fetch(`http://localhost:8000/quiz?category=${activeCat}`)
+      .then(r => r.json())
+      .then(setQuizzes)
+      .catch(console.error)
+  }, [activeCat])
 
   async function handleGenerate(e: React.FormEvent) {
     e.preventDefault()
@@ -16,18 +38,22 @@ function Home() {
     setLoading(false)
   }
 
+  function handleCategorySelect(id: string, label: string) {
+    if (activeCat === id) return
+    setActiveCat(id)
+    setActiveCatLabel(label)
+  }
+
+  
   return (
     <main
-      className="min-h-screen"
-      style={{
-        background: 'linear-gradient(135deg, #a8f0d8 0%, #e0f2fe 40%, #c7d2fe 100%)'
-      }}
+      className="min-h-screen bg-app"
     >
       <div className="max-w-2xl mx-auto px-6 pt-16 pb-8 text-center">
 
         {/* Heading */}
         <h1 className="text-4xl font-semibold text-gray-900 leading-tight mb-4">
-          No right or wrong answers.{' '}
+          No right or wrong answers.<br />
           <span className="text-primary">Just yours.</span>
         </h1>
 
@@ -38,31 +64,74 @@ function Home() {
         </p>
 
         {/* Generate bar */}
-        <form onSubmit={handleGenerate} className="flex gap-2 bg-white border border-gray-200 rounded-2xl p-2 shadow-sm">
+        <form
+          onSubmit={handleGenerate}
+          className="flex gap-2 bg-white border border-gray-200 rounded-2xl p-2 shadow-sm"
+        >
           <input
             type="text"
             value={topic}
             onChange={e => setTopic(e.target.value)}
-            placeholder="type any topic — perosnal habits, sports, music..."
+            placeholder="type any topic — personal habits, sports, music..."
             className="flex-1 px-4 py-3 text-sm text-gray-800 placeholder-gray-400 outline-none bg-transparent"
           />
           <button
             type="submit"
             disabled={loading || !topic.trim()}
-            className="bg-primary hover:bg-emerald-700 disabled:opacity-40 text-white text-sm font-medium px-6 py-3 rounded-xl transition whitespace-nowrap"
+            className="bg-primary hover:bg-primary-300 disabled:opacity-40 text-white text-sm font-medium px-6 py-3 rounded-xl transition whitespace-nowrap"
           >
             {loading ? 'generating...' : '✨ generate'}
           </button>
         </form>
 
-        <p className="text-xs text-gray-400 mt-3">
+        <p className="text-xs text-gray-400 mt-3 mb-10">
           AI will create a quiz around your topic instantly
         </p>
-
       </div>
-      <Categories onSelect={(id, label) => {
-        console.log(id, label)
-      }} />
+
+      {/* Categories */}
+      <Categories
+        activeCat={activeCat}
+        onSelect={handleCategorySelect}
+      />
+
+      {/* Quiz grid */}
+      {activeCat && (
+        <div ref={quizGridRef} className="max-w-3xl mx-auto px-6 mt-8 pb-16">
+          {quizzes.length === 0 ? (
+            <div className="text-center py-10 text-gray-400 text-sm">
+              <div className="text-3xl mb-3">🔍</div>
+              no quizzes in this category yet
+            </div>
+          ) : (
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-5">
+              {quizzes.map(quiz => (
+                <div
+                  key={quiz.id}
+                  onClick={() => navigate(`/quiz/${quiz.id}`)}
+                  className="bg-white/80 border border-white/95 rounded-2xl p-5 cursor-pointer hover:bg-white hover:-translate-y-0.5 hover:shadow-lg transition-all"
+                >
+                  <div className="text-3xl mb-3">{quiz.emoji}</div>
+                  <h3 className="text-sm font-bold text-gray-900 mb-1 leading-snug">
+                    {quiz.title}
+                  </h3>
+                  <p className="text-xs text-gray-500 leading-relaxed mb-3">
+                    {quiz.description}
+                  </p>
+                  <div className="flex items-center justify-between">
+                    <span className="text-xs font-medium text-primary bg-primary-light px-2.5 py-1 rounded-full">
+                      {activeCatLabel}
+                    </span>
+                    <span className="text-xs text-gray-400">
+                      {quiz.questions.length} questions
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
     </main>
   )
 }
