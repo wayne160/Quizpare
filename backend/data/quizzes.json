@@ -10,43 +10,691 @@
         "text": "How often do you brush your teeth?",
         "source": "https://ada.org.au/fdi-world-dental-federation-releases-toothbrushing-consensus",
         "options": [
-          { "text": "Twice a day", "percentage": 53 },
-          { "text": "Less than twice a day", "percentage": 47 }
+          {
+            "text": "Twice a day",
+            "percentage": 53
+          },
+          {
+            "text": "Less than twice a day",
+            "percentage": 47
+          }
         ]
       },
       {
         "text": "How often do you floss your teeth?",
         "source": "https://sunvalleypediatricdentistry.com/statistics-brushing-flossing-oral-health/",
         "options": [
-          { "text": "Daily", "percentage": 50.1 },
-          { "text": "Less than daily", "percentage": 31 },
-          { "text": "Never", "percentage": 18.5 }
+          {
+            "text": "Daily",
+            "percentage": 50.1
+          },
+          {
+            "text": "Less than daily",
+            "percentage": 31
+          },
+          {
+            "text": "Never",
+            "percentage": 18.5
+          }
         ]
       },
       {
         "text": "Do you have at least one tooth with untreated dental decay?",
         "source": "https://aestheticdentalclinic.com.au/dental-teeth-oral-health-statistics-australia/",
         "options": [
-          { "text": "Yes", "percentage": 32 },
-          { "text": "No", "percentage": 68 }
+          {
+            "text": "Yes",
+            "percentage": 32
+          },
+          {
+            "text": "No",
+            "percentage": 68
+          }
         ]
       },
       {
         "text": "Does dental pain impact you at work?",
         "source": "https://543dentalcentre.co.uk/healthcare/survey-reveals-shocking-statistics-about-nations-oral-hygiene/",
         "options": [
-          { "text": "Yes", "percentage": 26 },
-          { "text": "No", "percentage": 74 }
+          {
+            "text": "Yes",
+            "percentage": 26
+          },
+          {
+            "text": "No",
+            "percentage": 74
+          }
         ]
       },
       {
         "text": "Do you share your toothbrush with someone else?",
         "source": "https://www.nationaldentalcare.com.au/blog/30-fantastic-toothbrush-facts",
         "options": [
-          { "text": "Yes", "percentage": 55 },
-          { "text": "No", "percentage": 45 }
+          {
+            "text": "Yes",
+            "percentage": 55
+          },
+          {
+            "text": "No",
+            "percentage": 45
+          }
         ]
       }
     ]
-  }
+  },
+  {
+    "id": "1",
+    "title": "Sleeping Habits",
+    "description": "See how is your sleeping habits compared to others!",
+    "emoji": "😴",
+    "category": "lifestyle",
+    "questions": [
+      {
+        "text": "Do you get enough sleep?",
+        "source": "https://www.helpguide.org/wellness/sleep/sleep-statistics",
+        "options": [
+          {
+            "text": "Yes",
+            "percentage": 67.2
+          },
+          {
+            "text": "No",
+            "percentage": 32.8
+          }
+        ]
+      },
+      {
+        "text": "How do you sleep?",
+        "source": "https://www.sleepfoundation.org/how-sleep-works/sleep-facts-statistics",
+        "options": [
+          {
+            "text": "On your side",
+            "percentage": 54
+          },
+          {
+            "text": "On your back",
+            "percentage": 38
+          },
+          {
+            "text": "On your stomach",
+            "percentage": 7
+          }
+        ]
+      },
+      {
+        "text": "How often do you struggle to sleep?",
+        "source": "https://www.realinsurance.com.au/news-views/the-real-sleep-report",
+        "options": [
+          {
+            "text": "Always",
+            "percentage": 13
+          },
+          {
+            "text": "Often",
+            "percentage": 26
+          },
+          {
+            "text": "Sometimes",
+            "percentage": 40
+          },
+          {
+            "text": "Rarely",
+            "percentage": 18
+          },
+          {
+            "text": "Never",
+            "percentage": 4
+          }
+        ]
+      },
+      {
+        "text": "Do you make errors at work due to sleepiness or sleep problems?",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/28346149/",
+        "options": [
+          {
+            "text": "Yes",
+            "percentage": 29
+          },
+          {
+            "text": "No",
+            "percentage": 71
+          }
+        ]
+      },
+      {
+        "text": "What's your average sleep time?",
+        "source": "https://www.abs.gov.au/statistics/health/health-conditions-and-risks/measured-physical-activity-and-sleep/latest-release#sleep",
+        "options": [
+          {
+            "text": "Less than 6 hours",
+            "percentage": 9.1
+          },
+          {
+            "text": "6 to less than 7 hours",
+            "percentage": 17.7
+          },
+          {
+            "text": "7 hours to less than 8 hours",
+            "percentage": 35.1
+          },
+          {
+            "text": "8 to less than 9 hours",
+            "percentage": 27.3
+          },
+          {
+            "text": "9 to less than 10 hours",
+            "percentage": 8.4
+          },
+          {
+            "text": "10 or more hours",
+            "percentage": 2.4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Feminism",
+    "description": "What do you think of feminism in the society?",
+    "emoji": "♀️",
+    "category": "society",
+    "questions": [
+      {
+        "text": "Do you hold a positive or negative bias about women's ability to participate fully economically, politically or in education?",
+        "source": "https://humanrights.gov.au/human-rights-education/stats-and-facts-about-discrimination/statistics-about-gender-equality",
+        "options": [
+          {
+            "text": "Positive",
+            "percentage": 66
+          },
+          {
+            "text": "Negative",
+            "percentage": 34
+          }
+        ]
+      },
+      {
+        "text": "Do you believe we are close to or have already achieved equality?",
+        "source": "https://genderequality.gov.au/status-women-report-cards/2026-report-card",
+        "options": [
+          {
+            "text": "Yes",
+            "percentage": 60
+          },
+          {
+            "text": "No",
+            "percentage": 40
+          }
+        ]
+      },
+      {
+        "text": "What is your attitudes and beliefs around gender equality?",
+        "source": "https://www.plan.org.au/media-centre/research-reveals-everyday-australians-attitudes-on-gender-equality/",
+        "options": [
+          {
+            "text": "Trailblazer",
+            "percentage": 19
+          },
+          {
+            "text": "Hopeful",
+            "percentage": 24
+          },
+          {
+            "text": "Moderate",
+            "percentage": 23
+          },
+          {
+            "text": "Conflicted",
+            "percentage": 12
+          },
+          {
+            "text": "Indifferent",
+            "percentage": 6
+          },
+          {
+            "text": "Rejector",
+            "percentage": 17
+          }
+        ]
+      },
+      {
+        "text": "Do you think the government should do more to promote gender equality?",
+        "source": "https://focus2030.org/IMG/pdf/global_survey_gender_equality_australia.pdf",
+        "options": [
+          {
+            "text": "Yes",
+            "percentage": 53
+          },
+          {
+            "text": "No",
+            "percentage": 47
+          }
+        ]
+      },
+      {
+        "text": "Do you believe women should not aspire to do anything outside of the household?",
+        "source": "https://www.ipsos.com/en-hk/feminism-and-gender-equality-around-world",
+        "options": [
+          {
+            "text": "Yes",
+            "percentage": 20
+          },
+          {
+            "text": "No",
+            "percentage": 80
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "basketball-stats",
+    "title": "Basketball & Sports Opinions",
+    "description": "How do your sports opinions compare to everyone else?",
+    "emoji": "🏀",
+    "category": "sports",
+    "questions": [
+      {
+        "text": "What is your favourite sport to watch?",
+        "source": "https://news.gallup.com/poll/610046/football-retains-dominant-position-favorite-sport.aspx",
+        "options": [
+          {
+            "text": "Football (NFL)",
+            "percentage": 41
+          },
+          {
+            "text": "Basketball (NBA)",
+            "percentage": 9
+          },
+          {
+            "text": "Baseball (MLB)",
+            "percentage": 10
+          },
+          {
+            "text": "Soccer",
+            "percentage": 5
+          },
+          {
+            "text": "Something else or none",
+            "percentage": 35
+          }
+        ]
+      },
+      {
+        "text": "Which sport do you think is truly America's sport?",
+        "source": "https://www.pewresearch.org/short-reads/2024/03/11/5-facts-about-americans-and-sports/",
+        "options": [
+          {
+            "text": "Football",
+            "percentage": 53
+          },
+          {
+            "text": "Baseball",
+            "percentage": 27
+          },
+          {
+            "text": "Basketball",
+            "percentage": 8
+          },
+          {
+            "text": "Soccer",
+            "percentage": 3
+          },
+          {
+            "text": "Other",
+            "percentage": 9
+          }
+        ]
+      },
+      {
+        "text": "How closely do you follow professional or college sports?",
+        "source": "https://www.pewresearch.org/short-reads/2024/03/11/5-facts-about-americans-and-sports/",
+        "options": [
+          {
+            "text": "Extremely or very closely",
+            "percentage": 16
+          },
+          {
+            "text": "Somewhat closely",
+            "percentage": 22
+          },
+          {
+            "text": "Not too or not at all closely",
+            "percentage": 62
+          }
+        ]
+      },
+      {
+        "text": "Did you play organised, competitive sports in high school or college?",
+        "source": "https://www.pewresearch.org/short-reads/2024/03/11/5-facts-about-americans-and-sports/",
+        "options": [
+          {
+            "text": "Yes",
+            "percentage": 48
+          },
+          {
+            "text": "No",
+            "percentage": 52
+          }
+        ]
+      },
+      {
+        "text": "Why do you follow sports?",
+        "source": "https://www.pewresearch.org/short-reads/2024/03/11/5-facts-about-americans-and-sports/",
+        "options": [
+          {
+            "text": "To cheer for a specific team",
+            "percentage": 71
+          },
+          {
+            "text": "To be entertained",
+            "percentage": 69
+          },
+          {
+            "text": "To cheer for a specific player",
+            "percentage": 32
+          },
+          {
+            "text": "Because family follows sports",
+            "percentage": 23
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "animals-pets",
+    "title": "Animals & Pets",
+    "description": "How do your views on animals and pets compare to everyone else?",
+    "emoji": "🐾",
+    "category": "lifestyle",
+    "questions": [
+      {
+        "text": "Do you own a pet?",
+        "source": "https://www.pewresearch.org/short-reads/2023/07/07/about-half-us-of-pet-owners-say-their-pets-are-as-much-a-part-of-their-family-as-a-human-member/",
+        "options": [
+          {
+            "text": "Yes, one pet",
+            "percentage": 27
+          },
+          {
+            "text": "Yes, more than one",
+            "percentage": 35
+          },
+          {
+            "text": "No, I don't own a pet",
+            "percentage": 38
+          }
+        ]
+      },
+      {
+        "text": "If you have a pet, do you consider it as much a part of your family as a human member?",
+        "source": "https://www.pewresearch.org/short-reads/2023/07/07/about-half-us-of-pet-owners-say-their-pets-are-as-much-a-part-of-their-family-as-a-human-member/",
+        "options": [
+          {
+            "text": "Yes, just as much as a human",
+            "percentage": 51
+          },
+          {
+            "text": "Part of the family, but not the same",
+            "percentage": 46
+          },
+          {
+            "text": "Not really part of the family",
+            "percentage": 3
+          }
+        ]
+      },
+      {
+        "text": "Do you think society puts the right amount of emphasis on pets' wellbeing?",
+        "source": "https://www.pewresearch.org/short-reads/2023/07/07/about-half-us-of-pet-owners-say-their-pets-are-as-much-a-part-of-their-family-as-a-human-member/",
+        "options": [
+          {
+            "text": "Not enough emphasis",
+            "percentage": 26
+          },
+          {
+            "text": "About the right amount",
+            "percentage": 48
+          },
+          {
+            "text": "Too much emphasis",
+            "percentage": 26
+          }
+        ]
+      },
+      {
+        "text": "Do you think it is acceptable to use animals in scientific research?",
+        "source": "https://www.pewresearch.org/short-reads/2018/08/16/americans-are-divided-over-the-use-of-animals-in-scientific-research/",
+        "options": [
+          {
+            "text": "Yes, if it benefits human health",
+            "percentage": 47
+          },
+          {
+            "text": "No, it is not acceptable",
+            "percentage": 52
+          }
+        ]
+      },
+      {
+        "text": "Did you get a pet during the COVID-19 pandemic?",
+        "source": "https://www.aspca.org/about-us/press-releases/new-aspca-survey-shows-overwhelming-majority-dogs-and-cats-acquired-during",
+        "options": [
+          {
+            "text": "Yes, I got a pet during the pandemic",
+            "percentage": 20
+          },
+          {
+            "text": "No, I didn't",
+            "percentage": 80
+          }
+        ]
+      }
+    ]
+  },
+  {
+  "id": "clothing-habits",
+  "title": "Clothing & Shopping Habits",
+  "description": "How do your shopping habits compare to everyone else?",
+  "emoji": "👗",
+  "category": "lifestyle",
+  "questions": [
+    {
+      "text": "Have you bought secondhand or thrifted clothing in the past year?",
+      "source": "https://cf-assets-tup.thredup.com/resale_report/2025/ThredUp_Resale_Report_2025.pdf",
+      "options": [
+        { "text": "Yes, I bought secondhand clothing", "percentage": 58 },
+        { "text": "No, I only buy new", "percentage": 42 }
+      ]
+    },
+    {
+      "text": "Have you sold any of your old clothing in the past year?",
+      "source": "https://cf-assets-tup.thredup.com/resale_report/2025/ThredUp_Resale_Report_2025.pdf",
+      "options": [
+        { "text": "Yes, I have resold clothing", "percentage": 27 },
+        { "text": "No, I haven't resold anything", "percentage": 73 }
+      ]
+    },
+    {
+      "text": "When shopping, do you generally prefer buying in-store or online?",
+      "source": "https://www.pewresearch.org/internet/2016/12/19/online-shopping-and-purchasing-preferences/",
+      "options": [
+        { "text": "In-store — I like to see it in person", "percentage": 65 },
+        { "text": "Online — it's more convenient", "percentage": 34 }
+      ]
+    },
+    {
+      "text": "Have you ever bought something online that never arrived or was counterfeit and wasn't refunded?",
+      "source": "https://www.pewresearch.org/short-reads/2025/11/19/about-a-third-of-americans-say-theyve-had-an-online-shopping-scam-happen-to-them/",
+      "options": [
+        { "text": "Yes, it has happened to me", "percentage": 36 },
+        { "text": "No, never", "percentage": 64 }
+      ]
+    },
+    {
+      "text": "Have you cut back on buying cheap, lower-quality clothing because you can't resell it later?",
+      "source": "https://cf-assets-tup.thredup.com/resale_report/2025/ThredUp_Resale_Report_2025.pdf",
+      "options": [
+        { "text": "Yes, resale value changed how I shop", "percentage": 49 },
+        { "text": "No, I don't think about resale value", "percentage": 51 }
+      ]
+    }
+  ]
+},
+{
+  "id": "video-games",
+  "title": "Video Game",
+  "description": "How do your gaming habits and opinions compare to everyone else?",
+  "emoji": "🎮",
+  "category": "gaming",
+  "questions": [
+    {
+      "text": "Do you play video games on any device — console, phone, computer or tablet?",
+      "source": "https://news.gallup.com/poll/696956/video-games-wellbeing-playing-together-matters.aspx",
+      "options": [
+        { "text": "Yes, at least occasionally", "percentage": 48 },
+        { "text": "No, never", "percentage": 52 }
+      ]
+    },
+    {
+      "text": "Do you think video gaming counts as a real sport?",
+      "source": "https://yougov.com/articles/49149-is-video-gaming-a-real-sport-17-of-respondents-in-our-multi-market-poll-say-yes-75-do-not-agree",
+      "options": [
+        { "text": "Yes, it's a real sport", "percentage": 12 },
+        { "text": "No, it's not a real sport", "percentage": 75 },
+        { "text": "Not sure", "percentage": 13 }
+      ]
+    },
+    {
+      "text": "If you play video games, do you enjoy them more or less than when you first started?",
+      "source": "https://yougov.com/en-us/articles/49932-do-gamers-enjoy-games-less-than-they-used-to",
+      "options": [
+        { "text": "More than when I started", "percentage": 39 },
+        { "text": "About the same", "percentage": 43 },
+        { "text": "Less than when I started", "percentage": 18 }
+      ]
+    },
+    {
+      "text": "Do you think video games bring people joy?",
+      "source": "https://www.theesa.com/annual-esa-study-reveals-video-games-universal-appeal-across-generations/",
+      "options": [
+        { "text": "Yes, games are a genuine source of joy", "percentage": 84 },
+        { "text": "No, not really", "percentage": 16 }
+      ]
+    },
+    {
+      "text": "Do you think video games can help you make new friends and build relationships?",
+      "source": "https://www.theesa.com/annual-esa-study-reveals-video-games-universal-appeal-across-generations/",
+      "options": [
+        { "text": "Yes, games are a great way to connect with people", "percentage": 78 },
+        { "text": "No, I don't think games build real relationships", "percentage": 22 }
+      ]
+    }
+  ]
+},
+{
+  "id": "chinese-food",
+  "title": "Chinese Food",
+  "description": "How do your Chinese food habits compare to everyone else?",
+  "emoji": "🥡",
+  "category": "food",
+  "questions": [
+    {
+      "text": "How often do you eat Chinese food?",
+      "source": "https://www.nrn.com/restaurant-segments/survey-consumers-rely-on-restaurants-for-chinese-food",
+      "options": [
+        { "text": "At least once a month", "percentage": 36 },
+        { "text": "A few times a year", "percentage": 42 },
+        { "text": "Rarely or never", "percentage": 22 }
+      ]
+    },
+    {
+      "text": "Do you ever cook Chinese food at home?",
+      "source": "https://www.nrn.com/restaurant-segments/survey-consumers-rely-on-restaurants-for-chinese-food",
+      "options": [
+        { "text": "Yes, I cook it at home sometimes", "percentage": 20 },
+        { "text": "No, I only get it from restaurants", "percentage": 80 }
+      ]
+    },
+    {
+      "text": "Have you used a restaurant delivery app in the past six months?",
+      "source": "https://www.restaurantbusinessonline.com/technology/why-americans-food-delivery-habit-will-only-keep-growing",
+      "options": [
+        { "text": "Yes, I use delivery apps", "percentage": 67 },
+        { "text": "No, I don't use delivery apps", "percentage": 33 }
+      ]
+    },
+    {
+      "text": "How often do you order food delivery?",
+      "source": "https://www.restaurantbusinessonline.com/technology/why-americans-food-delivery-habit-will-only-keep-growing",
+      "options": [
+        { "text": "At least once a week", "percentage": 60 },
+        { "text": "Less than once a week", "percentage": 40 }
+      ]
+    },
+    {
+      "text": "How often do you visit a restaurant for dine-in, takeout or delivery?",
+      "source": "https://www.restaurantbusinessonline.com/technology/why-americans-food-delivery-habit-will-only-keep-growing",
+      "options": [
+        { "text": "At least once a week", "percentage": 67 },
+        { "text": "Less than once a week", "percentage": 33 }
+      ]
+    }
+  ]
+},
+{
+  "id": "ai-opinions",
+  "title": "Are You Ready for AI?",
+  "description": "Half of Americans are more worried about AI than excited — which side are you on?",
+  "emoji": "🤖",
+  "category": "tech",
+  "questions": [
+    {
+      "text": "When you think about AI becoming more common in daily life, how do you feel?",
+      "source": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
+      "options": [
+        { "text": "More concerned than excited", "percentage": 50 },
+        { "text": "Equally excited and concerned", "percentage": 38 },
+        { "text": "More excited than concerned", "percentage": 10 }
+      ]
+    },
+    {
+      "text": "Do you think AI will make people worse at thinking creatively?",
+      "source": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
+      "options": [
+        { "text": "Yes, it will make people less creative", "percentage": 53 },
+        { "text": "No, it will improve creativity", "percentage": 16 },
+        { "text": "It won't make much difference", "percentage": 16 },
+        { "text": "Not sure", "percentage": 15 }
+      ]
+    },
+    {
+      "text": "Do you think AI will reduce the total number of jobs in the US over the next 10 years?",
+      "source": "https://news.gallup.com/poll/648953/americans-express-real-concerns-artificial-intelligence.aspx",
+      "options": [
+        { "text": "Yes, it will cost jobs overall", "percentage": 75 },
+        { "text": "No, it won't reduce jobs overall", "percentage": 25 }
+      ]
+    },
+    {
+      "text": "Do you trust businesses to use AI responsibly?",
+      "source": "https://news.gallup.com/poll/648953/americans-express-real-concerns-artificial-intelligence.aspx",
+      "options": [
+        { "text": "Not at all", "percentage": 33 },
+        { "text": "Not very much", "percentage": 44 },
+        { "text": "Yes, at least somewhat", "percentage": 23 }
+      ]
+    },
+    {
+      "text": "Do you feel confident you could tell if a photo, video or piece of text was made by AI?",
+      "source": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
+      "options": [
+        { "text": "No, I'm not very confident I could tell", "percentage": 53 },
+        { "text": "Yes, I'm fairly confident I could tell", "percentage": 47 }
+      ]
+    }
+  ]
+}
 ]

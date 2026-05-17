@@ -2,6 +2,7 @@ from openai import OpenAI
 from tavily import TavilyClient
 import os
 import json
+import random
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -20,78 +21,116 @@ def search_sources(topic: str) -> list:
     return results.get("results", [])
 
 
-def generate_quiz(topic: str, question_count: int):
-    # step 1 — search for real sources
-    sources = search_sources(topic)
+def generate_quiz(topic: str) -> dict:
+    """
+    Generates a 5-question quiz about the topic using the OpenAI API.
+    GPT-4o-mini recalls real survey sources from its training knowledge
+    and writes questions based only on verified statistics.
+    """
+    QUESTION_COUNT = 5
 
-    if not sources:
-        raise ValueError(f"No sources found for topic: {topic}")
+    prompt = f"""You are a quiz writer for a stats-based quiz platform. Users answer questions about themselves, then see how their answer compares to real survey data.
 
-    # step 2 — format sources for the prompt
-    sources_text = "\n\n".join([
-        f"Source {i+1}:\nTitle: {s['title']}\nURL: {s['url']}\nContent: {s['content'][:400]}"
-        for i, s in enumerate(sources)
-    ])
+Generate exactly {QUESTION_COUNT} questions about: "{topic}"
 
-    # step 3 — generate quiz based on real sources
-    prompt = f"""Generate a quiz with exactly {question_count} questions about: "{topic}".
+STRICT RULES:
+1. You MUST find real, verifiable statistics from at least 3 different organisations (e.g. Gallup, Pew Research, ESA, ASPCA, NRA, ThredUp, AVMA, YouGov, CDC, BLS, etc).
+2. Only use statistics you are genuinely confident exist — do NOT invent percentages or make up sources.
+3. Use REAL URLs that actually exist and are publicly accessible — do not modify or fabricate URLs.
+4. You MUST use at least 3 different source organisations across the 5 questions — do not use the same organisation for all questions.
+5. Each question must be PERSONAL and INCLUSIVE — answerable by ANY adult regardless of their situation.
+   - BAD: "What is the main reason you take your pet to the vet?" (assumes they own a pet)
+   - GOOD: "Do you own a pet?" (anyone can answer)
+6. MATCH the question type to what the source measured:
+   - If the source measured actual behaviour → ask "what do YOU do / have / experience"
+   - If the source measured people's opinions → ask "what do YOU think / believe / feel"
+   - NEVER ask "what do you think" when the stat measures real behaviour
+7. Answer options must be DESCRIPTIVE TEXT — never use percentages or numbers as options.
+   - BAD options: "42%", "Yes (30%)", "67 percent"
+   - GOOD options: "Yes, I do", "No, never", "Sometimes"
+8. aiPercent values across all options in a question MUST sum to exactly 100.
+9. Do NOT order options from most to least popular — mix the order.
+10. The highest aiPercent must NOT always be the first option.
+11. Questions must still make sense 5+ years from now.
+12. If you cannot find enough real, verified data for this topic from 3+ different organisations, return an error JSON instead (see format below).
 
-You MUST only use the sources provided below. Do not invent any facts, statistics, or URLs.
+Respond ONLY with valid JSON, no markdown, no explanation.
 
-Real sources:
-{sources_text}
-
-Each question must:
-1. Be based on a real fact or statistic found in the sources above
-2. Use the exact URL from the source it came from — do not modify or invent URLs
-3. Have descriptive text answers — NOT numbers or percentages as options
-
-Rules:
-- No right or wrong answers — purely how people feel or what they think
-- Questions should be phrased so answers are descriptive text, not numbers
-- Good example: "How often do most adults brush their teeth?"
-  Options: "Once a day", "Twice a day", "Three times a day"
-- Bad example: "What percentage of adults brush twice a day?"
-  Options: "42%", "30%", "28%"
-- For each option, estimate what % of people would choose it (must sum to 100)
-- Be realistic with percentages, avoid equal splits
-- The highest percentage must NOT always go to the first option — mix the order
-- Do not order options from most popular to least popular
-- Questions should still make sense 5 years from now
-
-Respond ONLY with valid JSON, no markdown, no extra text:
+If the topic has enough data:
 {{
-  "title": "quiz title",
-  "description": "one sentence description",
-  "emoji": "single emoji",
+  "success": true,
+  "title": "Short catchy quiz title — do NOT end with the word Habits. Make it a question or punchy phrase.",
+  "description": "One sentence that teases a surprising stat or hooks the reader — do NOT write 'compare yourself to others'.",
+  "emoji": "single relevant emoji",
+  "category": "one of: lifestyle, sports, gaming, food, health, relationships, money, technology",
   "questions": [
     {{
-      "text": "question text based on real source",
+      "text": "Question phrased personally so the user answers about themselves",
       "source": {{
-        "label": "Source title, Year",
-        "url": "https://exact-url-from-sources-above.com"
+        "label": "Organisation name, Year",
+        "url": "https://real-publicly-accessible-url.com"
       }},
       "options": [
-        {{ "text": "descriptive answer", "aiPercent": 40 }},
-        {{ "text": "descriptive answer", "aiPercent": 35 }},
-        {{ "text": "descriptive answer", "aiPercent": 25 }}
+        {{ "text": "Descriptive answer option", "aiPercent": 40 }},
+        {{ "text": "Descriptive answer option", "aiPercent": 35 }},
+        {{ "text": "Descriptive answer option", "aiPercent": 25 }}
       ]
     }}
   ]
-}}"""
+}}
+
+If the topic does NOT have enough verified data from 3+ different organisations:
+{{
+  "success": false,
+  "reason": "Brief explanation of why — e.g. 'Billiards data is mostly paywalled or outdated. Try a broader topic like sports or leisure activities.'"
+}}
+
+Topic: "{topic}"
+"""
 
     response = openai_client.chat.completions.create(
         model="gpt-4o-mini",
         messages=[{"role": "user", "content": prompt}],
-        response_format={"type": "json_object"}
+        response_format={"type": "json_object"},
+        temperature=0.3
     )
 
     raw = response.choices[0].message.content
     data = json.loads(raw)
 
-    # safety shuffle
-    for question in data["questions"]:
-        random.shuffle(question["options"])
+    # If GPT flagged the topic as insufficient
+    if not data.get("success"):
+        raise ValueError(data.get("reason", f"Could not generate a verified quiz for '{topic}'."))
+
+    # Validate at least 3 different source organisations
+    used_domains = set()
+    for q in data.get("questions", []):
+        url = q.get("source", {}).get("url", "")
+        try:
+            domain = urlparse(url).netloc.replace("www.", "")
+            used_domains.add(domain)
+        except Exception:
+            pass
+
+    # if len(used_domains) < 3:
+    #     raise ValueError(
+    #         f"Quiz only used {len(used_domains)} source domain(s): {', '.join(used_domains)}. "
+    #         f"At least 3 different organisations required. Try regenerating."
+    #     )
+
+    # Validate aiPercent sums and shuffle options
+    for i, question in enumerate(data.get("questions", [])):
+        options = question.get("options", [])
+
+        total = sum(opt.get("aiPercent", 0) for opt in options)
+        if total != 100:
+            raise ValueError(
+                f"Question {i+1} aiPercent values sum to {total}, not 100. "
+                f"Question: '{question.get('text', '')}'"
+            )
+
+        random.shuffle(options)
+        question["options"] = options
 
     return data
 

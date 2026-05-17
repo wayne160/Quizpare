@@ -22,9 +22,9 @@ def health():
     return {"status": "ok"}
 
 @app.get("/quiz/generate")
-def quiz_generate(topic: str, question_count: int = 5):
+def quiz_generate(topic: str):
     try:
-        quiz = generate_quiz(topic, question_count)
+        quiz = generate_quiz(topic)
         return quiz
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))

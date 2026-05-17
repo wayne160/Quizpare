@@ -109,7 +109,7 @@ function QuizPage() {
             <div className="text-5xl mb-4">{quiz.emoji}</div>
             <h1 className="text-2xl font-bold text-gray-900 mb-2 leading-snug">{quiz.title}</h1>
             <p className="text-gray-500 text-sm mb-2 leading-relaxed">{quiz.description}</p>
-            <p className="text-xs text-gray-400 mb-8">{total} questions · real sources</p>
+            <p className="text-xs text-gray-400 mb-8">{total} questions</p>
             <button
               onClick={() => setPhase('question')}
               className="bg-primary text-white px-8 py-3 rounded-xl font-semibold text-sm hover:bg-primary-700 transition"

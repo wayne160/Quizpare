@@ -14,7 +14,7 @@ type Quiz = {
 function Home() {
   const navigate = useNavigate()
   const [topic, setTopic] = useState('')
-  const [loading, setLoading] = useState(false)
+  const [generateError, setGenerateError] = useState('')
   const [activeCat, setActiveCat] = useState<string | null>(null)
   const [activeCatLabel, setActiveCatLabel] = useState('')
   const [quizzes, setQuizzes] = useState<Quiz[]>([])
@@ -32,10 +32,7 @@ function Home() {
   async function handleGenerate(e: React.FormEvent) {
     e.preventDefault()
     if (!topic.trim()) return
-    setLoading(true)
-    // later: call backend, get quiz id, navigate to quiz page
-    // navigate(`/quiz/${id}`)
-    setLoading(false)
+    setGenerateError('AI generation under deployment.')
   }
 
   function handleCategorySelect(id: string, label: string) {
@@ -77,14 +74,18 @@ function Home() {
           />
           <button
             type="submit"
-            disabled={loading || !topic.trim()}
-            className="bg-primary hover:bg-primary-300 disabled:opacity-40 text-white text-sm font-medium px-6 py-3 rounded-xl transition whitespace-nowrap"
+            disabled={!topic.trim()}
+            className="bg-primary hover:bg-primary-700 disabled:opacity-40 text-white text-sm font-medium px-6 py-3 rounded-xl transition whitespace-nowrap"
           >
-            {loading ? 'generating...' : '✨ generate'}
+            ✨ generate
           </button>
         </form>
 
-        <p className="text-xs text-gray-400 mt-3 mb-10">
+        {generateError && (
+          <p className="text-xs text-red-500 mt-3">{generateError}</p>
+        )}
+
+        <p className="text-xs text-gray-400 mt-3 mb-5">
           AI will create a quiz around your topic instantly
         </p>
       </div>
