@@ -3,12 +3,17 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from ai import generate_quiz, suggest_topics, search_sources
 from quiz import get_quizzies_by_category, get_quiz_by_id
+from dotenv import load_dotenv
+import os
 
+load_dotenv()
 app = FastAPI()
+
+FRONTEND_URL = os.getenv("FRONTEND_URL")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[FRONTEND_URL],
     allow_methods=["*"],
     allow_headers=["*"],
 )
