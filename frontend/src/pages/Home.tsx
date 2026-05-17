@@ -24,6 +24,7 @@ function Home() {
     setQuizzes([])
     if (!activeCat) return
     quizGridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    console.log("API_URL:", API_URL);
     fetch(`${API_URL}/quiz?category=${activeCat}`)
       .then(r => r.json())
       .then(setQuizzes)
