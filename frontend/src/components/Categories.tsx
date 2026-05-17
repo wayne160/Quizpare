@@ -1,5 +1,3 @@
-import { useState } from 'react'
-
 const CATEGORIES = [
   { id: 'sports',        emoji: '🏀', label: 'Sports' },
   { id: 'music',         emoji: '🎵', label: 'Music' },
