@@ -13,6 +13,7 @@ FRONTEND_URL = os.getenv("FRONTEND_URL")
 
 app.add_middleware(
     CORSMiddleware,
+    allow_credentials=True,
     allow_origins=[FRONTEND_URL],
     allow_methods=["*"],
     allow_headers=["*"],
