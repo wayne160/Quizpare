@@ -19,11 +19,12 @@ function Home() {
   const [activeCatLabel, setActiveCatLabel] = useState('')
   const [quizzes, setQuizzes] = useState<Quiz[]>([])
   const quizGridRef = useRef<HTMLDivElement>(null)
+  const API_URL = import.meta.env.VITE_API_URL;
   useEffect(() => {
     setQuizzes([])
     if (!activeCat) return
     quizGridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
-    fetch(`http://localhost:8000/quiz?category=${activeCat}`)
+    fetch(`${API_URL}/quiz?category=${activeCat}`)
       .then(r => r.json())
       .then(setQuizzes)
       .catch(console.error)

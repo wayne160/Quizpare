@@ -32,9 +32,10 @@ function QuizPage() {
   const [currentIndex, setCurrentIndex] = useState(0)
   const [chosenIndex, setChosenIndex] = useState<number | null>(null)
   const [answers, setAnswers] = useState<string[]>([])
+  const API_URL = import.meta.env.VITE_API_URL;
 
   useEffect(() => {
-    fetch(`http://localhost:8000/quiz/${id}`)
+    fetch(`${API_URL}/quiz/${id}`)
       .then(r => r.json())
       .then(data => {
         setQuiz(data)
