@@ -18,16 +18,19 @@ function Home() {
   const [activeCat, setActiveCat] = useState<string | null>(null)
   const [activeCatLabel, setActiveCatLabel] = useState('')
   const [quizzes, setQuizzes] = useState<Quiz[]>([])
+  const [loadingQuizzes, setLoadingQuizzes] = useState(false)
   const quizGridRef = useRef<HTMLDivElement>(null)
   const API_URL = import.meta.env.VITE_API_URL;
   useEffect(() => {
     setQuizzes([])
     if (!activeCat) return
+    setLoadingQuizzes(true)
     quizGridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
     fetch(`${API_URL}/quiz?category=${activeCat}`)
       .then(r => r.json())
       .then(setQuizzes)
       .catch(console.error)
+      .finally(() => setLoadingQuizzes(false))
   }, [activeCat])
 
   async function handleGenerate(e: React.FormEvent) {
@@ -57,26 +60,26 @@ function Home() {
 
         {/* Subtext */}
         <p className="text-gray-500 text-lg leading-relaxed mb-10 max-w-lg mx-auto">
-          Answer honestly, then see how your thoughts compare to everyone else —
+          Answer honestly, then see how your behaviours and thoughts compare to everyone else —
           you might be more unique than you think.
         </p>
 
         {/* Generate bar */}
         <form
           onSubmit={handleGenerate}
-          className="flex gap-2 bg-white border border-gray-200 rounded-2xl p-2 shadow-sm"
+          className="flex flex-col sm:flex-row gap-2 bg-white border border-gray-200 rounded-2xl p-2 shadow-sm"
         >
           <input
             type="text"
             value={topic}
             onChange={e => setTopic(e.target.value)}
-            placeholder="type any topic — personal habits, sports, music..."
+            placeholder="type any topic — habits, sports, music..."
             className="flex-1 px-4 py-3 text-sm text-gray-800 placeholder-gray-400 outline-none bg-transparent"
           />
           <button
             type="submit"
             disabled={!topic.trim()}
-            className="bg-primary hover:bg-primary-700 disabled:opacity-40 text-white text-sm font-medium px-6 py-3 rounded-xl transition whitespace-nowrap"
+            className="bg-primary hover:bg-primary-700 disabled:opacity-40 text-white text-sm font-medium px-6 py-3 rounded-xl transition whitespace-nowrap w-full sm:w-auto"
           >
             ✨ generate
           </button>
@@ -100,7 +103,12 @@ function Home() {
       {/* Quiz grid */}
       {activeCat && (
         <div ref={quizGridRef} className="max-w-3xl mx-auto px-6 mt-8 pb-16">
-          {quizzes.length === 0 ? (
+          {loadingQuizzes ? (
+            <div className="text-center py-10 text-gray-400 text-sm">
+              <div className="w-8 h-8 border-2 border-primary border-t-transparent rounded-full animate-spin mx-auto mb-3" />
+              loading quizzes...
+            </div>
+          ) : quizzes.length === 0 ? (
             <div className="text-center py-10 text-gray-400 text-sm">
               <div className="text-3xl mb-3">🔍</div>
               no quizzes in this category yet
