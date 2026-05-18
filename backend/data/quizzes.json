@@ -495,206 +495,1344 @@
     ]
   },
   {
-  "id": "clothing-habits",
-  "title": "Clothing & Shopping Habits",
-  "description": "How do your shopping habits compare to everyone else?",
-  "emoji": "👗",
-  "category": "lifestyle",
-  "questions": [
-    {
-      "text": "Have you bought secondhand or thrifted clothing in the past year?",
-      "source": "https://cf-assets-tup.thredup.com/resale_report/2025/ThredUp_Resale_Report_2025.pdf",
-      "options": [
-        { "text": "Yes, I bought secondhand clothing", "percentage": 58 },
-        { "text": "No, I only buy new", "percentage": 42 }
-      ]
-    },
-    {
-      "text": "Have you sold any of your old clothing in the past year?",
-      "source": "https://cf-assets-tup.thredup.com/resale_report/2025/ThredUp_Resale_Report_2025.pdf",
-      "options": [
-        { "text": "Yes, I have resold clothing", "percentage": 27 },
-        { "text": "No, I haven't resold anything", "percentage": 73 }
-      ]
-    },
-    {
-      "text": "When shopping, do you generally prefer buying in-store or online?",
-      "source": "https://www.pewresearch.org/internet/2016/12/19/online-shopping-and-purchasing-preferences/",
-      "options": [
-        { "text": "In-store — I like to see it in person", "percentage": 65 },
-        { "text": "Online — it's more convenient", "percentage": 34 }
-      ]
-    },
-    {
-      "text": "Have you ever bought something online that never arrived or was counterfeit and wasn't refunded?",
-      "source": "https://www.pewresearch.org/short-reads/2025/11/19/about-a-third-of-americans-say-theyve-had-an-online-shopping-scam-happen-to-them/",
-      "options": [
-        { "text": "Yes, it has happened to me", "percentage": 36 },
-        { "text": "No, never", "percentage": 64 }
-      ]
-    },
-    {
-      "text": "Have you cut back on buying cheap, lower-quality clothing because you can't resell it later?",
-      "source": "https://cf-assets-tup.thredup.com/resale_report/2025/ThredUp_Resale_Report_2025.pdf",
-      "options": [
-        { "text": "Yes, resale value changed how I shop", "percentage": 49 },
-        { "text": "No, I don't think about resale value", "percentage": 51 }
-      ]
-    }
-  ]
-},
-{
-  "id": "video-games",
-  "title": "Video Game",
-  "description": "How do your gaming habits and opinions compare to everyone else?",
-  "emoji": "🎮",
-  "category": "gaming",
-  "questions": [
-    {
-      "text": "Do you play video games on any device — console, phone, computer or tablet?",
-      "source": "https://news.gallup.com/poll/696956/video-games-wellbeing-playing-together-matters.aspx",
-      "options": [
-        { "text": "Yes, at least occasionally", "percentage": 48 },
-        { "text": "No, never", "percentage": 52 }
-      ]
-    },
-    {
-      "text": "Do you think video gaming counts as a real sport?",
-      "source": "https://yougov.com/articles/49149-is-video-gaming-a-real-sport-17-of-respondents-in-our-multi-market-poll-say-yes-75-do-not-agree",
-      "options": [
-        { "text": "Yes, it's a real sport", "percentage": 12 },
-        { "text": "No, it's not a real sport", "percentage": 75 },
-        { "text": "Not sure", "percentage": 13 }
-      ]
-    },
-    {
-      "text": "If you play video games, do you enjoy them more or less than when you first started?",
-      "source": "https://yougov.com/en-us/articles/49932-do-gamers-enjoy-games-less-than-they-used-to",
-      "options": [
-        { "text": "More than when I started", "percentage": 39 },
-        { "text": "About the same", "percentage": 43 },
-        { "text": "Less than when I started", "percentage": 18 }
-      ]
-    },
-    {
-      "text": "Do you think video games bring people joy?",
-      "source": "https://www.theesa.com/annual-esa-study-reveals-video-games-universal-appeal-across-generations/",
-      "options": [
-        { "text": "Yes, games are a genuine source of joy", "percentage": 84 },
-        { "text": "No, not really", "percentage": 16 }
-      ]
-    },
-    {
-      "text": "Do you think video games can help you make new friends and build relationships?",
-      "source": "https://www.theesa.com/annual-esa-study-reveals-video-games-universal-appeal-across-generations/",
-      "options": [
-        { "text": "Yes, games are a great way to connect with people", "percentage": 78 },
-        { "text": "No, I don't think games build real relationships", "percentage": 22 }
-      ]
-    }
-  ]
-},
-{
-  "id": "chinese-food",
-  "title": "Chinese Food",
-  "description": "How do your Chinese food habits compare to everyone else?",
-  "emoji": "🥡",
-  "category": "food",
-  "questions": [
-    {
-      "text": "How often do you eat Chinese food?",
-      "source": "https://www.nrn.com/restaurant-segments/survey-consumers-rely-on-restaurants-for-chinese-food",
-      "options": [
-        { "text": "At least once a month", "percentage": 36 },
-        { "text": "A few times a year", "percentage": 42 },
-        { "text": "Rarely or never", "percentage": 22 }
-      ]
-    },
-    {
-      "text": "Do you ever cook Chinese food at home?",
-      "source": "https://www.nrn.com/restaurant-segments/survey-consumers-rely-on-restaurants-for-chinese-food",
-      "options": [
-        { "text": "Yes, I cook it at home sometimes", "percentage": 20 },
-        { "text": "No, I only get it from restaurants", "percentage": 80 }
-      ]
-    },
-    {
-      "text": "Have you used a restaurant delivery app in the past six months?",
-      "source": "https://www.restaurantbusinessonline.com/technology/why-americans-food-delivery-habit-will-only-keep-growing",
-      "options": [
-        { "text": "Yes, I use delivery apps", "percentage": 67 },
-        { "text": "No, I don't use delivery apps", "percentage": 33 }
-      ]
-    },
-    {
-      "text": "How often do you order food delivery?",
-      "source": "https://www.restaurantbusinessonline.com/technology/why-americans-food-delivery-habit-will-only-keep-growing",
-      "options": [
-        { "text": "At least once a week", "percentage": 60 },
-        { "text": "Less than once a week", "percentage": 40 }
-      ]
-    },
-    {
-      "text": "How often do you visit a restaurant for dine-in, takeout or delivery?",
-      "source": "https://www.restaurantbusinessonline.com/technology/why-americans-food-delivery-habit-will-only-keep-growing",
-      "options": [
-        { "text": "At least once a week", "percentage": 67 },
-        { "text": "Less than once a week", "percentage": 33 }
-      ]
-    }
-  ]
-},
-{
-  "id": "ai-opinions",
-  "title": "Are You Ready for AI?",
-  "description": "Half of Americans are more worried about AI than excited — which side are you on?",
-  "emoji": "🤖",
-  "category": "tech",
-  "questions": [
-    {
-      "text": "When you think about AI becoming more common in daily life, how do you feel?",
-      "source": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
-      "options": [
-        { "text": "More concerned than excited", "percentage": 50 },
-        { "text": "Equally excited and concerned", "percentage": 38 },
-        { "text": "More excited than concerned", "percentage": 10 }
-      ]
-    },
-    {
-      "text": "Do you think AI will make people worse at thinking creatively?",
-      "source": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
-      "options": [
-        { "text": "Yes, it will make people less creative", "percentage": 53 },
-        { "text": "No, it will improve creativity", "percentage": 16 },
-        { "text": "It won't make much difference", "percentage": 16 },
-        { "text": "Not sure", "percentage": 15 }
-      ]
-    },
-    {
-      "text": "Do you think AI will reduce the total number of jobs in the US over the next 10 years?",
-      "source": "https://news.gallup.com/poll/648953/americans-express-real-concerns-artificial-intelligence.aspx",
-      "options": [
-        { "text": "Yes, it will cost jobs overall", "percentage": 75 },
-        { "text": "No, it won't reduce jobs overall", "percentage": 25 }
-      ]
-    },
-    {
-      "text": "Do you trust businesses to use AI responsibly?",
-      "source": "https://news.gallup.com/poll/648953/americans-express-real-concerns-artificial-intelligence.aspx",
-      "options": [
-        { "text": "Not at all", "percentage": 33 },
-        { "text": "Not very much", "percentage": 44 },
-        { "text": "Yes, at least somewhat", "percentage": 23 }
-      ]
-    },
-    {
-      "text": "Do you feel confident you could tell if a photo, video or piece of text was made by AI?",
-      "source": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
-      "options": [
-        { "text": "No, I'm not very confident I could tell", "percentage": 53 },
-        { "text": "Yes, I'm fairly confident I could tell", "percentage": 47 }
-      ]
-    }
-  ]
-}
+    "id": "clothing-habits",
+    "title": "Clothing & Shopping Habits",
+    "description": "How do your shopping habits compare to everyone else?",
+    "emoji": "👗",
+    "category": "lifestyle",
+    "questions": [
+      {
+        "text": "Have you bought secondhand or thrifted clothing in the past year?",
+        "source": "https://cf-assets-tup.thredup.com/resale_report/2025/ThredUp_Resale_Report_2025.pdf",
+        "options": [
+          {
+            "text": "Yes, I bought secondhand clothing",
+            "percentage": 58
+          },
+          {
+            "text": "No, I only buy new",
+            "percentage": 42
+          }
+        ]
+      },
+      {
+        "text": "Have you sold any of your old clothing in the past year?",
+        "source": "https://cf-assets-tup.thredup.com/resale_report/2025/ThredUp_Resale_Report_2025.pdf",
+        "options": [
+          {
+            "text": "Yes, I have resold clothing",
+            "percentage": 27
+          },
+          {
+            "text": "No, I haven't resold anything",
+            "percentage": 73
+          }
+        ]
+      },
+      {
+        "text": "When shopping, do you generally prefer buying in-store or online?",
+        "source": "https://www.pewresearch.org/internet/2016/12/19/online-shopping-and-purchasing-preferences/",
+        "options": [
+          {
+            "text": "In-store — I like to see it in person",
+            "percentage": 65
+          },
+          {
+            "text": "Online — it's more convenient",
+            "percentage": 34
+          }
+        ]
+      },
+      {
+        "text": "Have you ever bought something online that never arrived or was counterfeit and wasn't refunded?",
+        "source": "https://www.pewresearch.org/short-reads/2025/11/19/about-a-third-of-americans-say-theyve-had-an-online-shopping-scam-happen-to-them/",
+        "options": [
+          {
+            "text": "Yes, it has happened to me",
+            "percentage": 36
+          },
+          {
+            "text": "No, never",
+            "percentage": 64
+          }
+        ]
+      },
+      {
+        "text": "Have you cut back on buying cheap, lower-quality clothing because you can't resell it later?",
+        "source": "https://cf-assets-tup.thredup.com/resale_report/2025/ThredUp_Resale_Report_2025.pdf",
+        "options": [
+          {
+            "text": "Yes, resale value changed how I shop",
+            "percentage": 49
+          },
+          {
+            "text": "No, I don't think about resale value",
+            "percentage": 51
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "video-games",
+    "title": "Video Game",
+    "description": "How do your gaming habits and opinions compare to everyone else?",
+    "emoji": "🎮",
+    "category": "gaming",
+    "questions": [
+      {
+        "text": "Do you play video games on any device — console, phone, computer or tablet?",
+        "source": "https://news.gallup.com/poll/696956/video-games-wellbeing-playing-together-matters.aspx",
+        "options": [
+          {
+            "text": "Yes, at least occasionally",
+            "percentage": 48
+          },
+          {
+            "text": "No, never",
+            "percentage": 52
+          }
+        ]
+      },
+      {
+        "text": "Do you think video gaming counts as a real sport?",
+        "source": "https://yougov.com/articles/49149-is-video-gaming-a-real-sport-17-of-respondents-in-our-multi-market-poll-say-yes-75-do-not-agree",
+        "options": [
+          {
+            "text": "Yes, it's a real sport",
+            "percentage": 12
+          },
+          {
+            "text": "No, it's not a real sport",
+            "percentage": 75
+          },
+          {
+            "text": "Not sure",
+            "percentage": 13
+          }
+        ]
+      },
+      {
+        "text": "If you play video games, do you enjoy them more or less than when you first started?",
+        "source": "https://yougov.com/en-us/articles/49932-do-gamers-enjoy-games-less-than-they-used-to",
+        "options": [
+          {
+            "text": "More than when I started",
+            "percentage": 39
+          },
+          {
+            "text": "About the same",
+            "percentage": 43
+          },
+          {
+            "text": "Less than when I started",
+            "percentage": 18
+          }
+        ]
+      },
+      {
+        "text": "Do you think video games bring people joy?",
+        "source": "https://www.theesa.com/annual-esa-study-reveals-video-games-universal-appeal-across-generations/",
+        "options": [
+          {
+            "text": "Yes, games are a genuine source of joy",
+            "percentage": 84
+          },
+          {
+            "text": "No, not really",
+            "percentage": 16
+          }
+        ]
+      },
+      {
+        "text": "Do you think video games can help you make new friends and build relationships?",
+        "source": "https://www.theesa.com/annual-esa-study-reveals-video-games-universal-appeal-across-generations/",
+        "options": [
+          {
+            "text": "Yes, games are a great way to connect with people",
+            "percentage": 78
+          },
+          {
+            "text": "No, I don't think games build real relationships",
+            "percentage": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chinese-food",
+    "title": "Chinese Food",
+    "description": "How do your Chinese food habits compare to everyone else?",
+    "emoji": "🥡",
+    "category": "food",
+    "questions": [
+      {
+        "text": "How often do you eat Chinese food?",
+        "source": "https://www.nrn.com/restaurant-segments/survey-consumers-rely-on-restaurants-for-chinese-food",
+        "options": [
+          {
+            "text": "At least once a month",
+            "percentage": 36
+          },
+          {
+            "text": "A few times a year",
+            "percentage": 42
+          },
+          {
+            "text": "Rarely or never",
+            "percentage": 22
+          }
+        ]
+      },
+      {
+        "text": "Do you ever cook Chinese food at home?",
+        "source": "https://www.nrn.com/restaurant-segments/survey-consumers-rely-on-restaurants-for-chinese-food",
+        "options": [
+          {
+            "text": "Yes, I cook it at home sometimes",
+            "percentage": 20
+          },
+          {
+            "text": "No, I only get it from restaurants",
+            "percentage": 80
+          }
+        ]
+      },
+      {
+        "text": "Have you used a restaurant delivery app in the past six months?",
+        "source": "https://www.restaurantbusinessonline.com/technology/why-americans-food-delivery-habit-will-only-keep-growing",
+        "options": [
+          {
+            "text": "Yes, I use delivery apps",
+            "percentage": 67
+          },
+          {
+            "text": "No, I don't use delivery apps",
+            "percentage": 33
+          }
+        ]
+      },
+      {
+        "text": "How often do you order food delivery?",
+        "source": "https://www.restaurantbusinessonline.com/technology/why-americans-food-delivery-habit-will-only-keep-growing",
+        "options": [
+          {
+            "text": "At least once a week",
+            "percentage": 60
+          },
+          {
+            "text": "Less than once a week",
+            "percentage": 40
+          }
+        ]
+      },
+      {
+        "text": "How often do you visit a restaurant for dine-in, takeout or delivery?",
+        "source": "https://www.restaurantbusinessonline.com/technology/why-americans-food-delivery-habit-will-only-keep-growing",
+        "options": [
+          {
+            "text": "At least once a week",
+            "percentage": 67
+          },
+          {
+            "text": "Less than once a week",
+            "percentage": 33
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai-opinions",
+    "title": "Are You Ready for AI?",
+    "description": "Half of Americans are more worried about AI than excited — which side are you on?",
+    "emoji": "🤖",
+    "category": "tech",
+    "questions": [
+      {
+        "text": "When you think about AI becoming more common in daily life, how do you feel?",
+        "source": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
+        "options": [
+          {
+            "text": "More concerned than excited",
+            "percentage": 50
+          },
+          {
+            "text": "Equally excited and concerned",
+            "percentage": 38
+          },
+          {
+            "text": "More excited than concerned",
+            "percentage": 10
+          }
+        ]
+      },
+      {
+        "text": "Do you think AI will make people worse at thinking creatively?",
+        "source": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
+        "options": [
+          {
+            "text": "Yes, it will make people less creative",
+            "percentage": 53
+          },
+          {
+            "text": "No, it will improve creativity",
+            "percentage": 16
+          },
+          {
+            "text": "It won't make much difference",
+            "percentage": 16
+          },
+          {
+            "text": "Not sure",
+            "percentage": 15
+          }
+        ]
+      },
+      {
+        "text": "Do you think AI will reduce the total number of jobs in the US over the next 10 years?",
+        "source": "https://news.gallup.com/poll/648953/americans-express-real-concerns-artificial-intelligence.aspx",
+        "options": [
+          {
+            "text": "Yes, it will cost jobs overall",
+            "percentage": 75
+          },
+          {
+            "text": "No, it won't reduce jobs overall",
+            "percentage": 25
+          }
+        ]
+      },
+      {
+        "text": "Do you trust businesses to use AI responsibly?",
+        "source": "https://news.gallup.com/poll/648953/americans-express-real-concerns-artificial-intelligence.aspx",
+        "options": [
+          {
+            "text": "Not at all",
+            "percentage": 33
+          },
+          {
+            "text": "Not very much",
+            "percentage": 44
+          },
+          {
+            "text": "Yes, at least somewhat",
+            "percentage": 23
+          }
+        ]
+      },
+      {
+        "text": "Do you feel confident you could tell if a photo, video or piece of text was made by AI?",
+        "source": "https://www.pewresearch.org/science/2025/09/17/how-americans-view-ai-and-its-impact-on-people-and-society/",
+        "options": [
+          {
+            "text": "No, I'm not very confident I could tell",
+            "percentage": 53
+          },
+          {
+            "text": "Yes, I'm fairly confident I could tell",
+            "percentage": 47
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "music",
+    "title": "What Kind of Music Person Are You?",
+    "description": "Most people spend nearly 3 hours a day listening to music — but what you listen to says a lot about you.",
+    "emoji": "🎵",
+    "category": "music",
+    "questions": [
+      {
+        "text": "Have you ever learned to play a musical instrument?",
+        "source": "https://today.yougov.com/society/articles/43512-young-americans-increasingly-exposed-music",
+        "options": [
+          {
+            "text": "Yes, I have played an instrument",
+            "percentage": 66
+          },
+          {
+            "text": "No, I never have",
+            "percentage": 34
+          }
+        ]
+      },
+      {
+        "text": "If you play or have played an instrument, does it come naturally to you?",
+        "source": "https://today.yougov.com/society/articles/43512-young-americans-increasingly-exposed-music",
+        "options": [
+          {
+            "text": "No, it doesn't come naturally",
+            "percentage": 50
+          },
+          {
+            "text": "Yes, it feels natural to me",
+            "percentage": 36
+          },
+          {
+            "text": "Not sure",
+            "percentage": 14
+          }
+        ]
+      },
+      {
+        "text": "What is your favourite music genre?",
+        "source": "https://today.yougov.com/entertainment/articles/45699-americans-opinions-different-music-genres-poll",
+        "options": [
+          {
+            "text": "Classic rock",
+            "percentage": 20
+          },
+          {
+            "text": "Pop",
+            "percentage": 14
+          },
+          {
+            "text": "Rap or hip-hop",
+            "percentage": 13
+          },
+          {
+            "text": "Country",
+            "percentage": 12
+          },
+          {
+            "text": "Something else",
+            "percentage": 41
+          }
+        ]
+      },
+      {
+        "text": "Do you think music is important to your mental health?",
+        "source": "https://www.ifpi.org/ifpis-global-study-finds-were-listening-to-more-music-in-more-ways-than-ever/",
+        "options": [
+          {
+            "text": "Yes, music is important to my mental health",
+            "percentage": 71
+          },
+          {
+            "text": "No, not really",
+            "percentage": 29
+          }
+        ]
+      },
+      {
+        "text": "Do you think AI should be able to clone or imitate a music artist's voice without their permission?",
+        "source": "https://www.ifpi.org/ifpis-global-study-finds-were-listening-to-more-music-in-more-ways-than-ever/",
+        "options": [
+          {
+            "text": "No, artists must give permission",
+            "percentage": 74
+          },
+          {
+            "text": "Yes, AI should be free to use any voice",
+            "percentage": 26
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "personality",
+    "title": "Introvert or Extrovert — Which Are You?",
+    "description": "More Americans identify as introverts than extroverts — but 68% still enjoy when a stranger starts a conversation.",
+    "emoji": "🧠",
+    "category": "personality",
+    "questions": [
+      {
+        "text": "How would you describe your personality?",
+        "source": "https://yougov.com/en-us/articles/45537-extroverts-have-advantages-introverts-poll",
+        "options": [
+          {
+            "text": "Introvert — I prefer quieter, solitary settings",
+            "percentage": 39
+          },
+          {
+            "text": "A mix of both introvert and extrovert",
+            "percentage": 31
+          },
+          {
+            "text": "Extrovert — I thrive around people",
+            "percentage": 22
+          },
+          {
+            "text": "Not sure",
+            "percentage": 8
+          }
+        ]
+      },
+      {
+        "text": "Do you think introverts or extroverts make better leaders?",
+        "source": "https://yougov.com/en-us/articles/45537-extroverts-have-advantages-introverts-poll",
+        "options": [
+          {
+            "text": "Extroverts make better leaders",
+            "percentage": 52
+          },
+          {
+            "text": "There's no real difference",
+            "percentage": 26
+          },
+          {
+            "text": "Introverts make better leaders",
+            "percentage": 9
+          },
+          {
+            "text": "Not sure",
+            "percentage": 13
+          }
+        ]
+      },
+      {
+        "text": "Do you think personality is shaped more by your upbringing and environment, or are people just born that way?",
+        "source": "https://yougov.com/en-us/articles/45537-extroverts-have-advantages-introverts-poll",
+        "options": [
+          {
+            "text": "Environment — people are shaped by their experiences",
+            "percentage": 44
+          },
+          {
+            "text": "Born that way — it's in your nature",
+            "percentage": 33
+          },
+          {
+            "text": "Not sure",
+            "percentage": 23
+          }
+        ]
+      },
+      {
+        "text": "Do you enjoy it when a stranger starts a conversation with you?",
+        "source": "https://today.yougov.com/society/articles/16765-introverted-america",
+        "options": [
+          {
+            "text": "Yes, I enjoy talking to strangers",
+            "percentage": 68
+          },
+          {
+            "text": "No, I'd rather they didn't",
+            "percentage": 20
+          },
+          {
+            "text": "It depends on the situation",
+            "percentage": 12
+          }
+        ]
+      },
+      {
+        "text": "Did you feel lonely at some point yesterday?",
+        "source": "https://news.gallup.com/poll/651881/daily-loneliness-afflicts-one-five.aspx",
+        "options": [
+          {
+            "text": "No, I didn't feel lonely",
+            "percentage": 80
+          },
+          {
+            "text": "Yes, I felt lonely at some point",
+            "percentage": 20
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marriage",
+    "title": "Do You Believe in Marriage?",
+    "description": "Only 23% of Americans think being married is essential to a fulfilling life — where do you stand?",
+    "emoji": "💍",
+    "category": "relationships",
+    "questions": [
+      {
+        "text": "How do you feel about the future of marriage and family in America?",
+        "source": "https://www.pewresearch.org/social-trends/2023/09/14/public-has-mixed-views-on-the-modern-american-family/",
+        "options": [
+          {
+            "text": "Pessimistic — things are heading in the wrong direction",
+            "percentage": 40
+          },
+          {
+            "text": "Neither optimistic nor pessimistic",
+            "percentage": 29
+          },
+          {
+            "text": "Optimistic — things will work out fine",
+            "percentage": 25
+          },
+          {
+            "text": "Not sure",
+            "percentage": 6
+          }
+        ]
+      },
+      {
+        "text": "Do you think being married is essential for living a fulfilling life?",
+        "source": "https://www.pewresearch.org/social-trends/2023/09/14/public-has-mixed-views-on-the-modern-american-family/",
+        "options": [
+          {
+            "text": "No, marriage isn't essential for fulfilment",
+            "percentage": 77
+          },
+          {
+            "text": "Yes, marriage is very important for fulfilment",
+            "percentage": 23
+          }
+        ]
+      },
+      {
+        "text": "When unhappy couples split up, what do you think is more often true?",
+        "source": "https://www.pewresearch.org/social-trends/2023/09/14/public-has-mixed-views-on-the-modern-american-family/",
+        "options": [
+          {
+            "text": "They stayed in a bad marriage too long",
+            "percentage": 55
+          },
+          {
+            "text": "They got divorced too quickly",
+            "percentage": 43
+          },
+          {
+            "text": "Not sure",
+            "percentage": 2
+          }
+        ]
+      },
+      {
+        "text": "Do you think same-sex marriage should be legal?",
+        "source": "https://news.gallup.com/poll/506636/sex-marriage-support-holds-high.aspx",
+        "options": [
+          {
+            "text": "Yes, it should be legal",
+            "percentage": 71
+          },
+          {
+            "text": "No, it should not be legal",
+            "percentage": 29
+          }
+        ]
+      },
+      {
+        "text": "Do you think couples therapy is an important part of a successful relationship?",
+        "source": "https://today.yougov.com/society/articles/51546-what-do-americans-think-are-the-keys-to-a-successful-relationship",
+        "options": [
+          {
+            "text": "No, it's not that important",
+            "percentage": 83
+          },
+          {
+            "text": "Yes, it's very important",
+            "percentage": 17
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food-choices",
+    "title": "What Kind of Eater Are You?",
+    "description": "84% of Americans think their diet is at least somewhat healthy — but only 4% are actually vegetarian.",
+    "emoji": "🥗",
+    "category": "food",
+    "questions": [
+      {
+        "text": "How would you describe your overall diet?",
+        "source": "https://news.gallup.com/poll/693497/adults-rate-diet-healthy-worry-food-safety.aspx",
+        "options": [
+          {
+            "text": "Very healthy",
+            "percentage": 24
+          },
+          {
+            "text": "Somewhat healthy",
+            "percentage": 60
+          },
+          {
+            "text": "Not too healthy",
+            "percentage": 13
+          },
+          {
+            "text": "Not healthy at all",
+            "percentage": 3
+          }
+        ]
+      },
+      {
+        "text": "How would you describe your eating preferences?",
+        "source": "https://news.gallup.com/poll/510038/identify-vegetarian-vegan.aspx",
+        "options": [
+          {
+            "text": "I eat everything — no restrictions",
+            "percentage": 95
+          },
+          {
+            "text": "I am vegetarian",
+            "percentage": 4
+          },
+          {
+            "text": "I am vegan",
+            "percentage": 1
+          }
+        ]
+      },
+      {
+        "text": "Have you followed a specific diet or eating pattern in the past year?",
+        "source": "https://www.foodnavigator-usa.com/Article/2026/01/21/ific-survey-how-americans-view-health-and-food-choices/",
+        "options": [
+          {
+            "text": "Yes, I follow a specific diet or eating pattern",
+            "percentage": 57
+          },
+          {
+            "text": "No, I just eat what I like",
+            "percentage": 43
+          }
+        ]
+      },
+      {
+        "text": "Do you trust that the food available in most grocery stores is safe to eat?",
+        "source": "https://news.gallup.com/poll/693497/adults-rate-diet-healthy-worry-food-safety.aspx",
+        "options": [
+          {
+            "text": "Yes, I trust grocery store food is safe",
+            "percentage": 73
+          },
+          {
+            "text": "No, I have concerns about food safety",
+            "percentage": 27
+          }
+        ]
+      },
+      {
+        "text": "Do you find nutrition advice confusing because it seems to keep changing?",
+        "source": "https://www.foodnavigator-usa.com/Article/2026/01/21/ific-survey-how-americans-view-health-and-food-choices/",
+        "options": [
+          {
+            "text": "Yes, it's hard to know what to believe",
+            "percentage": 80
+          },
+          {
+            "text": "No, I feel pretty confident about nutrition",
+            "percentage": 20
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "work",
+    "title": "How Do You Really Feel About Work?",
+    "description": "81% of workers think they'd be just as productive in 4 days — do you agree?",
+    "emoji": "💼",
+    "category": "work",
+    "questions": [
+      {
+        "text": "If you work, do you think you could be just as effective working four days a week instead of five?",
+        "source": "https://www.apa.org/pubs/reports/work-in-america/2024",
+        "options": [
+          {
+            "text": "Yes, four days would be just as productive",
+            "percentage": 81
+          },
+          {
+            "text": "No, five days are needed to get things done",
+            "percentage": 19
+          }
+        ]
+      },
+      {
+        "text": "If you work, do you do some or all of your work from home?",
+        "source": "https://www.bls.gov/news.release/archives/atus_06272024.htm",
+        "options": [
+          {
+            "text": "Yes, I work from home at least sometimes",
+            "percentage": 35
+          },
+          {
+            "text": "No, I always work at my workplace",
+            "percentage": 65
+          }
+        ]
+      },
+      {
+        "text": "If you work, which best describes your working arrangement?",
+        "source": "https://www.conference-board.org/press/job-satisfaction-2024",
+        "options": [
+          {
+            "text": "Hybrid — a mix of home and office",
+            "percentage": 28
+          },
+          {
+            "text": "Fully remote — working from home",
+            "percentage": 13
+          },
+          {
+            "text": "Fully on-site — always at the workplace",
+            "percentage": 59
+          }
+        ]
+      },
+      {
+        "text": "Do you think the four-day workweek will become the norm in America within your lifetime?",
+        "source": "https://www.apa.org/pubs/reports/work-in-america/2024",
+        "options": [
+          {
+            "text": "Yes, I think it will become standard",
+            "percentage": 67
+          },
+          {
+            "text": "No, I don't think it will happen",
+            "percentage": 33
+          }
+        ]
+      },
+      {
+        "text": "Are you worried your employer uses technology to monitor or spy on you during work hours?",
+        "source": "https://www.apa.org/pubs/reports/work-in-america/2024",
+        "options": [
+          {
+            "text": "Yes, I worry about being monitored",
+            "percentage": 35
+          },
+          {
+            "text": "No, I don't worry about this",
+            "percentage": 65
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "career-types",
+    "title": "What Kind of Career Person Are You?",
+    "description": "Only 61% of Americans believe the American Dream still exists — do you?",
+    "emoji": "🧭",
+    "category": "work",
+    "questions": [
+      {
+        "text": "Do you think the American Dream — working hard to get ahead — still exists?",
+        "source": "https://yougov.com/en-us/articles/45934-more-americans-believe-american-dream-now",
+        "options": [
+          {
+            "text": "Yes, it still exists",
+            "percentage": 61
+          },
+          {
+            "text": "No, it no longer exists",
+            "percentage": 27
+          },
+          {
+            "text": "Not sure",
+            "percentage": 12
+          }
+        ]
+      },
+      {
+        "text": "Do you think the American Dream is personally attainable for you?",
+        "source": "https://yougov.com/en-us/articles/45934-more-americans-believe-american-dream-now",
+        "options": [
+          {
+            "text": "Yes, it feels attainable for me",
+            "percentage": 44
+          },
+          {
+            "text": "No, it doesn't feel attainable",
+            "percentage": 40
+          },
+          {
+            "text": "Not sure",
+            "percentage": 16
+          }
+        ]
+      },
+      {
+        "text": "If you work, how do you see your current job?",
+        "source": "https://www.pewresearch.org/social-trends/2024/12/10/how-americans-view-their-jobs-2024/",
+        "options": [
+          {
+            "text": "A career I'm committed to",
+            "percentage": 50
+          },
+          {
+            "text": "Just a job to get me by",
+            "percentage": 35
+          },
+          {
+            "text": "A stepping stone to something bigger",
+            "percentage": 15
+          }
+        ]
+      },
+      {
+        "text": "Are you self-employed, a freelancer, or do you run your own business?",
+        "source": "https://www.bls.gov/opub/ted/2024/nonagricultural-self-employment-rate-at-5-7-percent-in-fourth-quarter-2023.htm",
+        "options": [
+          {
+            "text": "Yes, I work for myself",
+            "percentage": 6
+          },
+          {
+            "text": "No, I work for an employer",
+            "percentage": 94
+          }
+        ]
+      },
+      {
+        "text": "Do you think you have a good quality job — one that offers fair pay, security and a sense of meaning?",
+        "source": "https://news.gallup.com/poll/703376/self-employed-workers-employees-hold-quality-jobs.aspx",
+        "options": [
+          {
+            "text": "Yes, I think I have a quality job",
+            "percentage": 40
+          },
+          {
+            "text": "No, I don't think my job meets that standard",
+            "percentage": 60
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "screen-time-phones",
+    "title": "Are You Addicted to Your Phone?",
+    "description": "43% of Americans admit they're addicted to their phone — and 53% have never gone 24 hours without one.",
+    "emoji": "📱",
+    "category": "tech",
+    "questions": [
+      {
+        "text": "Do you think you spend too much time on your smartphone?",
+        "source": "https://news.gallup.com/poll/393785/americans-close-wary-bond-smartphone.aspx",
+        "options": [
+          {
+            "text": "Yes, I spend too much time on it",
+            "percentage": 58
+          },
+          {
+            "text": "No, my usage feels about right",
+            "percentage": 42
+          }
+        ]
+      },
+      {
+        "text": "Do you consider yourself addicted to your phone?",
+        "source": "https://www.reviews.org/mobile/cell-phone-addiction/",
+        "options": [
+          {
+            "text": "Yes, I feel addicted to my phone",
+            "percentage": 43
+          },
+          {
+            "text": "No, I don't feel addicted",
+            "percentage": 57
+          }
+        ]
+      },
+      {
+        "text": "How often do you use the internet?",
+        "source": "https://www.pewresearch.org/short-reads/2026/01/08/internet-use-smartphone-ownership-digital-divides-in-u-s/",
+        "options": [
+          {
+            "text": "Almost constantly",
+            "percentage": 41
+          },
+          {
+            "text": "Several times a day",
+            "percentage": 38
+          },
+          {
+            "text": "About once a day or less",
+            "percentage": 21
+          }
+        ]
+      },
+      {
+        "text": "Do you feel uneasy when you leave your phone at home?",
+        "source": "https://www.reviews.org/mobile/cell-phone-addiction/",
+        "options": [
+          {
+            "text": "Yes, I feel uneasy without it",
+            "percentage": 76
+          },
+          {
+            "text": "No, I'm fine without it",
+            "percentage": 24
+          }
+        ]
+      },
+      {
+        "text": "Overall, do you think your smartphone has made your life better or worse?",
+        "source": "https://news.gallup.com/poll/393785/americans-close-wary-bond-smartphone.aspx",
+        "options": [
+          {
+            "text": "Better — it's genuinely improved my life",
+            "percentage": 65
+          },
+          {
+            "text": "No real difference either way",
+            "percentage": 23
+          },
+          {
+            "text": "Worse — it's had a negative impact",
+            "percentage": 12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loneliness-friendship",
+    "title": "Are You Lonely?",
+    "description": "More than half of Americans say they feel lonely — but most won't admit it to anyone.",
+    "emoji": "🫂",
+    "category": "relationships",
+    "questions": [
+      {
+        "text": "Did you feel lonely at some point yesterday?",
+        "source": "https://news.gallup.com/poll/651881/daily-loneliness-afflicts-one-five.aspx",
+        "options": [
+          {
+            "text": "No, I didn't feel lonely",
+            "percentage": 80
+          },
+          {
+            "text": "Yes, I felt lonely at some point",
+            "percentage": 20
+          }
+        ]
+      },
+      {
+        "text": "Overall, would you say you currently feel lonely?",
+        "source": "https://www.managedhealthcareexecutive.com/view/more-than-half-of-americans-are-lonely-survey-shows",
+        "options": [
+          {
+            "text": "No, I don't feel lonely",
+            "percentage": 43
+          },
+          {
+            "text": "Yes, I feel lonely",
+            "percentage": 57
+          }
+        ]
+      },
+      {
+        "text": "Do you think technology — phones and social media — makes loneliness in America worse?",
+        "source": "https://www.gse.harvard.edu/ideas/usable-knowledge/24/10/what-causing-our-epidemic-loneliness-and-how-can-we-fix-it",
+        "options": [
+          {
+            "text": "Yes, technology makes loneliness worse",
+            "percentage": 73
+          },
+          {
+            "text": "No, technology helps people connect",
+            "percentage": 27
+          }
+        ]
+      },
+      {
+        "text": "Do you think not spending enough time with family is a major reason Americans feel lonely?",
+        "source": "https://www.gse.harvard.edu/ideas/usable-knowledge/24/10/what-causing-our-epidemic-loneliness-and-how-can-we-fix-it",
+        "options": [
+          {
+            "text": "Yes, lack of family time is a big factor",
+            "percentage": 66
+          },
+          {
+            "text": "No, I don't think that's the main reason",
+            "percentage": 34
+          }
+        ]
+      },
+      {
+        "text": "Do you think being overworked or too busy contributes significantly to loneliness in America?",
+        "source": "https://www.gse.harvard.edu/ideas/usable-knowledge/24/10/what-causing-our-epidemic-loneliness-and-how-can-we-fix-it",
+        "options": [
+          {
+            "text": "Yes, being too busy is a big cause of loneliness",
+            "percentage": 62
+          },
+          {
+            "text": "No, I don't think busyness is the main cause",
+            "percentage": 38
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "travel-vacation",
+    "title": "Are You Getting Enough Vacation?",
+    "description": "Americans take the fewest vacation days of any country surveyed — and 65% still feel they don't get enough.",
+    "emoji": "✈️",
+    "category": "lifestyle",
+    "questions": [
+      {
+        "text": "How often do you go a year or more without taking a vacation?",
+        "source": "https://www.expedia.com/newsroom/expedia-report-finds-americans-win-the-gold-medal-for-taking-fewest-vacation-days-globally/",
+        "options": [
+          {
+            "text": "Often — I regularly go more than a year between vacations",
+            "percentage": 32
+          },
+          {
+            "text": "Sometimes — it happens occasionally",
+            "percentage": 36
+          },
+          {
+            "text": "Rarely — I always take regular vacations",
+            "percentage": 32
+          }
+        ]
+      },
+      {
+        "text": "If you're planning a vacation, which type appeals to you most?",
+        "source": "https://www.ipsos.com/en-us/us-consumer-travel-intentions",
+        "options": [
+          {
+            "text": "Beach or sunny destination",
+            "percentage": 30
+          },
+          {
+            "text": "Family trip",
+            "percentage": 28
+          },
+          {
+            "text": "Romantic getaway",
+            "percentage": 26
+          },
+          {
+            "text": "Major domestic adventure",
+            "percentage": 16
+          }
+        ]
+      },
+      {
+        "text": "When you travel for vacation, do you mainly stay in the US or go abroad?",
+        "source": "https://www.bankrate.com/credit-cards/news/survey-summer-vacation/",
+        "options": [
+          {
+            "text": "Mainly domestic — I stay in the US",
+            "percentage": 38
+          },
+          {
+            "text": "A mix of both domestic and international",
+            "percentage": 47
+          },
+          {
+            "text": "Mainly international — I prefer going abroad",
+            "percentage": 15
+          }
+        ]
+      },
+      {
+        "text": "Do you use all of your paid vacation or time off each year?",
+        "source": "https://www.expedia.com/newsroom/expedia-report-finds-americans-win-the-gold-medal-for-taking-fewest-vacation-days-globally/",
+        "options": [
+          {
+            "text": "No, I always leave some vacation days unused",
+            "percentage": 53
+          },
+          {
+            "text": "Yes, I use all of my time off",
+            "percentage": 47
+          }
+        ]
+      },
+      {
+        "text": "Would you be willing to go into debt to pay for a vacation?",
+        "source": "https://www.bankrate.com/credit-cards/news/survey-summer-vacation/",
+        "options": [
+          {
+            "text": "Yes, I'd take on debt to travel",
+            "percentage": 29
+          },
+          {
+            "text": "No, I only travel if I can fully afford it",
+            "percentage": 71
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "exercise-fitness",
+    "title": "How Active Are You Really?",
+    "description": "Less than half of Americans meet the federal guidelines for aerobic exercise — where do you stand?",
+    "emoji": "🏃",
+    "category": "lifestyle",
+    "questions": [
+      {
+        "text": "How many days a week do you typically exercise for at least 30 minutes?",
+        "source": "https://news.gallup.com/poll/173948/americans-exercise-feel-best-appearance.aspx",
+        "options": [
+          {
+            "text": "None — I don't exercise regularly",
+            "percentage": 29
+          },
+          {
+            "text": "1 to 3 days a week",
+            "percentage": 34
+          },
+          {
+            "text": "4 to 6 days a week",
+            "percentage": 23
+          },
+          {
+            "text": "Every day",
+            "percentage": 14
+          }
+        ]
+      },
+      {
+        "text": "Do you meet the federal guidelines for aerobic exercise — at least 150 minutes of moderate activity per week?",
+        "source": "https://www.cdc.gov/nchs/products/databriefs/db555.htm",
+        "options": [
+          {
+            "text": "Yes, I meet or exceed those guidelines",
+            "percentage": 47
+          },
+          {
+            "text": "No, I fall short of those guidelines",
+            "percentage": 53
+          }
+        ]
+      },
+      {
+        "text": "Do you play any team sports or group exercise activities in a typical week?",
+        "source": "https://www.ipsos.com/en/global-views-to-sports-2021",
+        "options": [
+          {
+            "text": "No, I don't do team sports or group activities",
+            "percentage": 61
+          },
+          {
+            "text": "Yes, I participate in team sports or group activities",
+            "percentage": 39
+          }
+        ]
+      },
+      {
+        "text": "How much effort do you put into taking care of your physical health?",
+        "source": "https://www.pewresearch.org/science/2026/04/07/americans-value-their-health-but-many-face-challenges-in-taking-care-of-it/",
+        "options": [
+          {
+            "text": "A lot of effort",
+            "percentage": 40
+          },
+          {
+            "text": "Some effort",
+            "percentage": 53
+          },
+          {
+            "text": "No effort at all",
+            "percentage": 7
+          }
+        ]
+      },
+      {
+        "text": "Do you also include muscle-strengthening exercises like weights or resistance training at least twice a week?",
+        "source": "https://www.cdc.gov/active-people-healthy-nation/php/data-research/index.html",
+        "options": [
+          {
+            "text": "Yes, strength training is part of my routine",
+            "percentage": 26
+          },
+          {
+            "text": "No, I don't do regular strength training",
+            "percentage": 74
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "happiness",
+    "title": "How Happy Are You Really?",
+    "description": "The US just hit its lowest-ever ranking in the World Happiness Report — but most Americans still say they're satisfied with their own lives.",
+    "emoji": "😊",
+    "category": "lifestyle",
+    "questions": [
+      {
+        "text": "How satisfied are you with the way things are going in your personal life?",
+        "source": "https://news.gallup.com/poll/655493/new-low-satisfied-personal-life.aspx",
+        "options": [
+          {
+            "text": "Very satisfied",
+            "percentage": 44
+          },
+          {
+            "text": "Somewhat satisfied",
+            "percentage": 37
+          },
+          {
+            "text": "Somewhat dissatisfied",
+            "percentage": 9
+          },
+          {
+            "text": "Very dissatisfied",
+            "percentage": 8
+          }
+        ]
+      },
+      {
+        "text": "Generally speaking, how happy would you say you are?",
+        "source": "https://www.cbsnews.com/news/happiest-countries-world-list-2024-united-states-gallup/",
+        "options": [
+          {
+            "text": "Very happy",
+            "percentage": 21
+          },
+          {
+            "text": "Fairly happy",
+            "percentage": 55
+          },
+          {
+            "text": "Not too happy",
+            "percentage": 24
+          }
+        ]
+      },
+      {
+        "text": "Would you say you are thriving — feeling good about your life now and optimistic about the future?",
+        "source": "https://news.gallup.com/poll/610133/less-half-americans-satisfied-own-lives.aspx",
+        "options": [
+          {
+            "text": "Yes, I would say I am thriving",
+            "percentage": 52
+          },
+          {
+            "text": "No, I am struggling or suffering",
+            "percentage": 48
+          }
+        ]
+      },
+      {
+        "text": "Would you describe yourself as a happy person?",
+        "source": "https://www.ipsos.com/en-us/global-attitudes-to-happiness-and-quality-of-life",
+        "options": [
+          {
+            "text": "Yes, I would describe myself as happy",
+            "percentage": 69
+          },
+          {
+            "text": "No, I would not describe myself as happy",
+            "percentage": 31
+          }
+        ]
+      },
+      {
+        "text": "Is your financial situation a major source of unhappiness in your life?",
+        "source": "https://www.ipsos.com/en-us/global-attitudes-to-happiness-and-quality-of-life",
+        "options": [
+          {
+            "text": "Yes, finances are a major source of unhappiness for me",
+            "percentage": 67
+          },
+          {
+            "text": "No, finances are not a major source of unhappiness",
+            "percentage": 33
+          }
+        ]
+      }
+    ]
+  }
 ]
