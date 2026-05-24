@@ -32,6 +32,8 @@ function QuizPage() {
   const [currentIndex, setCurrentIndex] = useState(0)
   const [chosenIndex, setChosenIndex] = useState<number | null>(null)
   const [answers, setAnswers] = useState<string[]>([])
+  const [summary, setSummary] = useState<string | null>(null)
+  const [summaryLoading, setSummaryLoading] = useState(false)
   const API_URL = import.meta.env.VITE_API_URL;
 
   useEffect(() => {
@@ -84,6 +86,16 @@ function QuizPage() {
   function handleNext() {
     if (isLast) {
       setPhase('done')
+      setSummaryLoading(true)
+      fetch(`${API_URL}/quiz/summary`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ quiz_id: id, answers })
+      })
+        .then(r => r.json())
+        .then(data => setSummary(data.summary))
+        .catch(err => console.error(err))
+        .finally(() => setSummaryLoading(false))
     } else {
       setCurrentIndex(i => i + 1)
       setChosenIndex(null)
@@ -96,6 +108,7 @@ function QuizPage() {
     setCurrentIndex(0)
     setAnswers([])
     setChosenIndex(null)
+    setSummary(null)
   }
 
   return (
@@ -263,6 +276,28 @@ function QuizPage() {
                 )
               })}
             </div>
+
+            {summaryLoading && (
+              <div className="flex items-center gap-2 justify-center py-4 text-gray-400 text-sm mb-4">
+                <div className="flex gap-1.5">
+                  {[0, 1, 2].map(i => (
+                    <span
+                      key={i}
+                      className="w-2 h-2 rounded-full bg-primary-400 animate-pulse"
+                      style={{ animationDelay: `${i * 200}ms` }}
+                    />
+                  ))}
+                </div>
+                <span>generating your summary...</span>
+              </div>
+            )}
+
+            {summary && (
+              <div className="bg-primary-50 border border-primary-200 rounded-xl px-5 py-4 mb-6 text-left">
+                <p className="text-xs font-bold text-primary-700 uppercase tracking-widest mb-2">your summary</p>
+                <p className="text-sm text-gray-700 leading-relaxed">{summary}</p>
+              </div>
+            )}
 
             <div className="flex gap-3 justify-center flex-wrap">
               <button

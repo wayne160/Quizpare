@@ -1,7 +1,7 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from ai import generate_quiz, suggest_topics, search_sources
+from ai import generate_quiz, suggest_topics, search_sources, generate_summary
 from quiz import get_quizzies_by_category, get_quiz_by_id
 from dotenv import load_dotenv
 import os
@@ -57,3 +57,17 @@ def get_quizzies(category: str):
 def get_quiz(quiz_id: str):
     result = get_quiz_by_id(quiz_id)
     return result
+
+class SummaryRequest(BaseModel):
+    quiz_id: str
+    answers: list[str]
+
+@app.post("/quiz/summary")
+def quiz_summary(req: SummaryRequest):
+    try:
+        quiz = get_quiz_by_id(req.quiz_id)
+        summary = generate_summary(quiz, req.answers)
+        return {"summary": summary}
+    except Exception as e:
+        print(e)
+        raise HTTPException(status_code=500, detail="failed to generate summary")

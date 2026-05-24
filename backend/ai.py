@@ -163,3 +163,50 @@ Respond ONLY with valid JSON, no markdown, no extra text:
 
     raw = response.choices[0].message.content
     return json.loads(raw)
+
+def build_prompt(quiz: dict, user_answers: list[str]) -> str:
+    lines = []
+    for question, answer in zip(quiz["questions"], user_answers):
+        # Find the percentage for the user's chosen answer
+        chosen_option = next(
+            (opt for opt in question["options"] if opt["text"] == answer),
+            None
+        )
+        percentage = chosen_option["percentage"] if chosen_option else "unknown"
+        
+        lines.append(f"Question: {question['text']}")
+        lines.append(f"User's answer: {answer}")
+        lines.append(f"This answer was chosen by {percentage}% of people")
+        lines.append("")
+    
+    return "\n".join(lines)
+
+def generate_summary(quiz: dict, user_answers: list[str]) -> str:
+    prompt = build_prompt(quiz, user_answers)
+
+    response = openai_client.chat.completions.create(
+        model="gpt-4o",
+        messages=[
+            {
+                "role": "system",
+                "content": """You are a warm, objective summariser for a quiz platform called Statsful.
+The user has answered 5 questions about themselves. Each answer includes how they compare to real survey data.
+
+Your job:
+- Write a short, cohesive 2 sentence summary of the user as a whole
+- For fact-based questions: if there is a clear evidence-based reason to suggest something, mention it once, gently
+- For opinion-based questions: only reflect, never suggest or imply they should think differently
+- Never use judgmental language. Never say "only", "just", "surprisingly", or "you should"
+- Write like a smart, casual friend texting you their honest take — not a professional report
+- Use informal language, contractions, keep it conversational
+- If any of the user's answers suggest a pattern that could clearly benefit from a simple action, include one specific, concrete suggestion at the end
+"""
+            },
+            {
+                "role": "user",
+                "content": prompt
+            }
+        ]
+    )
+    
+    return response.choices[0].message.content
