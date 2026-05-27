@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useParams, useNavigate } from 'react-router-dom'
+import { useParams, useNavigate, useLocation } from 'react-router-dom'
 
 type Option = {
   text: string
@@ -25,6 +25,7 @@ type Phase = 'intro' | 'question' | 'loading' | 'result' | 'done'
 function QuizPage() {
   const { id } = useParams()
   const navigate = useNavigate()
+  const { state } = useLocation()
 
   const [quiz, setQuiz] = useState<Quiz | null>(null)
   const [pageLoading, setPageLoading] = useState(true)
@@ -34,34 +35,54 @@ function QuizPage() {
   const [answers, setAnswers] = useState<string[]>([])
   const [summary, setSummary] = useState<string | null>(null)
   const [summaryLoading, setSummaryLoading] = useState(false)
-  const API_URL = import.meta.env.VITE_API_URL;
+  const API_URL = import.meta.env.VITE_API_URL
 
   useEffect(() => {
+    if (!id) {
+      const topic = state?.topic
+      if (!topic) { setPageLoading(false); return }
+      fetch(`${API_URL}/quiz/generate?topic=${encodeURIComponent(topic)}`)
+        .then(r => r.json())
+        .then(data => { setQuiz(data); setPageLoading(false) })
+        .catch(err => { console.error(err); setPageLoading(false) })
+      return
+    }
     fetch(`${API_URL}/quiz/${id}`)
       .then(r => r.json())
-      .then(data => {
-        setQuiz(data)
-        setPageLoading(false)
-      })
-      .catch(err => {
-        console.error(err)
-        setPageLoading(false)
-      })
+      .then(data => { setQuiz(data); setPageLoading(false) })
+      .catch(err => { console.error(err); setPageLoading(false) })
   }, [id])
 
   if (pageLoading) return (
-    <div
-      className="min-h-screen flex items-center justify-center bg-app"
-    >
-      <div className="flex gap-2">
-        {[0, 1, 2].map(i => (
-          <span
-            key={i}
-            className="w-2.5 h-2.5 rounded-full bg-primary-500 animate-bounce"
-            style={{ animationDelay: `${i * 150}ms` }}
-          />
-        ))}
-      </div>
+    <div className="min-h-screen flex items-center justify-center bg-app px-6">
+      {!id ? (
+        <div className="bg-white/88 backdrop-blur border border-white/95 rounded-2xl p-10 shadow-sm text-center max-w-sm w-full">
+          <div className="text-5xl mb-5 animate-pulse">✨</div>
+          <h2 className="text-xl font-bold text-gray-900 mb-2">Building your quiz</h2>
+          {state?.topic && (
+            <p className="text-sm text-primary-600 font-medium bg-primary-50 border border-primary-100 rounded-full px-4 py-1 inline-block mb-6">
+              {state.topic}
+            </p>
+          )}
+          <p className="text-xs text-gray-400 mb-6">searching sources and generating questions...</p>
+          <div className="h-1 w-full bg-gray-100 rounded-full overflow-hidden">
+            <div
+              className="h-1 bg-primary-400 rounded-full"
+              style={{ width: '45%', animation: 'indeterminate 1.6s ease-in-out infinite' }}
+            />
+          </div>
+        </div>
+      ) : (
+        <div className="flex gap-2">
+          {[0, 1, 2].map(i => (
+            <span
+              key={i}
+              className="w-2.5 h-2.5 rounded-full bg-primary-500 animate-bounce"
+              style={{ animationDelay: `${i * 150}ms` }}
+            />
+          ))}
+        </div>
+      )}
     </div>
   )
 
@@ -90,7 +111,7 @@ function QuizPage() {
       fetch(`${API_URL}/quiz/summary`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ quiz_id: id, answers })
+        body: JSON.stringify({ quiz, answers })
       })
         .then(r => r.json())
         .then(data => setSummary(data.summary))

@@ -1,7 +1,7 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from ai import generate_quiz, suggest_topics, search_sources, generate_summary
+from ai import generate_quiz, search_sources, generate_summary
 from quiz import get_quizzies_by_category, get_quiz_by_id
 from dotenv import load_dotenv
 import os
@@ -29,14 +29,8 @@ def health():
 
 @app.get("/quiz/generate")
 def quiz_generate(topic: str):
-    try:
-        quiz = generate_quiz(topic)
-        return quiz
-    except ValueError as e:
-        raise HTTPException(status_code=404, detail=str(e))
-    except Exception as e:
-        print(e)
-        raise HTTPException(status_code=500, detail="failed to generate quiz")
+    quiz = generate_quiz(topic)
+    return quiz
 
 @app.get("/test/tavily")
 def test_tavily(topic: str):
@@ -59,14 +53,13 @@ def get_quiz(quiz_id: str):
     return result
 
 class SummaryRequest(BaseModel):
-    quiz_id: str
+    quiz: dict
     answers: list[str]
 
 @app.post("/quiz/summary")
 def quiz_summary(req: SummaryRequest):
     try:
-        quiz = get_quiz_by_id(req.quiz_id)
-        summary = generate_summary(quiz, req.answers)
+        summary = generate_summary(req.quiz, req.answers)
         return {"summary": summary}
     except Exception as e:
         print(e)

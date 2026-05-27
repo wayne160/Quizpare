@@ -14,7 +14,6 @@ type Quiz = {
 function Home() {
   const navigate = useNavigate()
   const [topic, setTopic] = useState('')
-  const [generateError, setGenerateError] = useState('')
   const [activeCat, setActiveCat] = useState<string | null>(null)
   const [activeCatLabel, setActiveCatLabel] = useState('')
   const [quizzes, setQuizzes] = useState<Quiz[]>([])
@@ -33,10 +32,10 @@ function Home() {
       .finally(() => setLoadingQuizzes(false))
   }, [activeCat])
 
-  async function handleGenerate(e: React.FormEvent) {
+  function handleGenerate(e: React.FormEvent) {
     e.preventDefault()
     if (!topic.trim()) return
-    setGenerateError('AI generation under deployment.')
+    navigate('/quiz/ai', { state: { topic } })
   }
 
   function handleCategorySelect(id: string, label: string) {
@@ -84,10 +83,6 @@ function Home() {
             ✨ generate
           </button>
         </form>
-
-        {generateError && (
-          <p className="text-xs text-red-500 mt-3">{generateError}</p>
-        )}
 
         <p className="text-xs text-gray-400 mt-3 mb-5">
           AI will create a quiz around your topic instantly

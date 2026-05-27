@@ -19,6 +19,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
+        <Route path="/quiz/ai" element={<QuizPage />} />
         <Route path="/quiz/:id" element={<QuizPage />} />
       </Routes>
     </BrowserRouter>
