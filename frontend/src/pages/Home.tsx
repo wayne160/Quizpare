@@ -53,14 +53,13 @@ function Home() {
 
         {/* Heading */}
         <h1 className="text-4xl font-semibold text-gray-900 leading-tight mb-4">
-          No right or wrong answers.<br />
-          <span className="text-primary">Just yours.</span>
+          How well do you know<br />
+          <span className="text-primary">yourself?</span>
         </h1>
 
         {/* Subtext */}
         <p className="text-gray-500 text-lg leading-relaxed mb-10 max-w-lg mx-auto">
-          Answer honestly, then see how your behaviours and thoughts compare to everyone else —
-          you might be more unique than you think.
+          Answer honestly and see how you compare to everyone else — backed by real data from trusted sources.
         </p>
 
         {/* Generate bar */}
