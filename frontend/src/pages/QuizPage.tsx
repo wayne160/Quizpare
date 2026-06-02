@@ -38,19 +38,23 @@ function QuizPage() {
   const API_URL = import.meta.env.VITE_API_URL
 
   useEffect(() => {
+    const controller = new AbortController()
+    const { signal } = controller
+
     if (!id) {
       const topic = state?.topic
       if (!topic) { setPageLoading(false); return }
-      fetch(`${API_URL}/quiz/generate?topic=${encodeURIComponent(topic)}`)
+      fetch(`${API_URL}/quiz/generate?topic=${encodeURIComponent(topic)}`, { signal })
         .then(r => r.json())
         .then(data => { setQuiz(data); setPageLoading(false) })
-        .catch(err => { console.error(err); setPageLoading(false) })
-      return
+        .catch(err => { if (err.name !== 'AbortError') { console.error(err); setPageLoading(false) } })
+      return () => controller.abort()
     }
-    fetch(`${API_URL}/quiz/${id}`)
+    fetch(`${API_URL}/quiz/${id}`, { signal })
       .then(r => r.json())
       .then(data => { setQuiz(data); setPageLoading(false) })
-      .catch(err => { console.error(err); setPageLoading(false) })
+      .catch(err => { if (err.name !== 'AbortError') { console.error(err); setPageLoading(false) } })
+    return () => controller.abort()
   }, [id])
 
   if (pageLoading) return (
