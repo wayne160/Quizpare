@@ -1834,5 +1834,59 @@
         ]
       }
     ]
-  }
+  },
+  {
+  "id": "movie-personality",
+  "title": "What's Your Movie Personality?",
+  "description": "See how your movie habits compare with real survey data from movie fans.",
+  "emoji": "🎬",
+  "category": "popculture",
+  "questions": [
+    {
+      "text": "How many movies have you watched in a movie theater in the past 12 months?",
+      "source": "https://news.gallup.com/poll/388538/movie-theater-attendance-far-below-historical-norms.aspx",
+      "options": [
+        { "text": "None", "percentage": 61 },
+        { "text": "1-4 movies", "percentage": 31 },
+        { "text": "5 or more movies", "percentage": 9 }
+      ]
+    },
+    {
+      "text": "Do you usually keep your movie watching at home or in theaters?",
+      "source": "https://apnews.com/article/a1b6b6d48f47389f422ab7299c4e3e74",
+      "options": [
+        { "text": "I streamed a new release in the past year", "percentage": 75 },
+        { "text": "I did not stream a new release in the past year", "percentage": 25 }
+      ]
+    },
+    {
+      "text": "What best describes your feelings toward horror movies?",
+      "source": "https://yougov.co.uk/topics/philosophy/survey-results/daily/2017/12/14/f7290/2",
+      "options": [
+        { "text": "They're my favourite", "percentage": 6 },
+        { "text": "I like watching them", "percentage": 25 },
+        { "text": "I don't really like them", "percentage": 30 },
+        { "text": "I hate horror and don't watch them", "percentage": 31 },
+        { "text": "Other / Don't know", "percentage": 8 }
+      ]
+    },
+    {
+      "text": "When it comes to horror movies, which do you prefer?",
+      "source": "https://yougov.com/en-us/articles/44107-no-film-genre-divides-americans-like-horror-does",
+      "options": [
+        { "text": "Classic horror movies", "percentage": 32 },
+        { "text": "New horror movies", "percentage": 21 },
+        { "text": "No preference", "percentage": 47 }
+      ]
+    },
+    {
+      "text": "Would you like to see more comedy movies being made?",
+      "source": "https://yougov.com/en-us/articles/50213-superhero-fatigue-and-reboot-resistance-among-americans",
+      "options": [
+        { "text": "Yes", "percentage": 57 },
+        { "text": "No", "percentage": 43 }
+      ]
+    }
+  ]
+}
 ]
