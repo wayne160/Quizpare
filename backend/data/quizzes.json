@@ -1840,7 +1840,7 @@
   "title": "What's Your Movie Personality?",
   "description": "See how your movie habits compare with real survey data from movie fans.",
   "emoji": "🎬",
-  "category": "popculture",
+  "category": "lifestyle",
   "questions": [
     {
       "text": "How many movies have you watched in a movie theater in the past 12 months?",
@@ -1885,6 +1885,835 @@
       "options": [
         { "text": "Yes", "percentage": 57 },
         { "text": "No", "percentage": 43 }
+      ]
+    }
+  ]
+},
+{
+  "id": "travel-personality",
+  "title": "What Kind of Traveler Are You?",
+  "description": "Compare your travel habits and vacation style with real travelers.",
+  "emoji": "✈️",
+  "category": "travel",
+  "questions": [
+    {
+      "text": "Which travel personality sounds most like you?",
+      "source": "https://nypost.com/2025/12/18/lifestyle/who-you-are-on-vacation-determines-your-travel-persona-survey/",
+      "options": [
+        { "text": "Mastermind (love planning)", "percentage": 37 },
+        { "text": "Thrillseeker (adventure first)", "percentage": 26 },
+        { "text": "Connoisseur (food-focused)", "percentage": 16 },
+        { "text": "Floater (go with the flow)", "percentage": 14 },
+        { "text": "Vacay Scout (prepared for anything)", "percentage": 7 }
+      ]
+    },
+    {
+      "text": "How do you usually plan a trip?",
+      "source": "https://cdn.flyscoot.com/prod/docs/default-source/thematic-articles/solo-travel/unpacking-the-solo-travel-trend-white-paper.pdf",
+      "options": [
+        { "text": "Plan every detail in advance", "percentage": 47 },
+        { "text": "Plan the major parts only", "percentage": 33 },
+        { "text": "Decide as I go", "percentage": 16 },
+        { "text": "Barely plan at all", "percentage": 4 }
+      ]
+    },
+    {
+      "text": "Would you extend your vacation by a day if it meant having a better experience?",
+      "source": "https://nypost.com/2025/12/18/lifestyle/who-you-are-on-vacation-determines-your-travel-persona-survey/",
+      "options": [
+        { "text": "Yes", "percentage": 75 },
+        { "text": "No", "percentage": 25 }
+      ]
+    },
+    {
+      "text": "Are you interested in taking a solo trip?",
+      "source": "https://www.insightvacations.com/blog/travel-trends-2025/",
+      "options": [
+        { "text": "Yes", "percentage": 69 },
+        { "text": "No", "percentage": 31 }
+      ]
+    },
+    {
+      "text": "When planning a vacation today, what matters most?",
+      "source": "https://nypost.com/2026/04/29/lifestyle/why-americans-are-spending-less-on-travel-this-year-survey/",
+      "options": [
+        { "text": "Getting the best value", "percentage": 29 },
+        { "text": "Getting the lowest price", "percentage": 22 },
+        { "text": "Something else", "percentage": 49 }
+      ]
+    }
+  ]
+},
+{
+  "id": "dating-apps",
+  "title": "Your Online Dating Style",
+  "description": "See how your online dating attitudes compare with other singles and dating app users.",
+  "emoji": "❤️",
+  "category": "relationships",
+  "questions": [
+    {
+      "text": "Have you ever used an online dating site or app?",
+      "source": "https://www.pewresearch.org/short-reads/2023/02/02/key-findings-about-online-dating-in-the-u-s/",
+      "options": [
+        { "text": "Yes", "percentage": 30 },
+        { "text": "No", "percentage": 70 }
+      ]
+    },
+    {
+      "text": "What kind of relationship are you primarily looking for through online dating?",
+      "source": "https://ssrs.com/insights/the-public-and-online-dating-in-2024/",
+      "options": [
+        { "text": "Serious relationship only", "percentage": 41 },
+        { "text": "Both serious and casual", "percentage": 39 },
+        { "text": "Casual relationship only", "percentage": 20 }
+      ]
+    },
+    {
+      "text": "How would you describe your experience with online dating?",
+      "source": "https://ssrs.com/insights/the-public-and-online-dating-in-2024/",
+      "options": [
+        { "text": "Positive", "percentage": 41 },
+        { "text": "Neutral", "percentage": 27 },
+        { "text": "Negative", "percentage": 32 }
+      ]
+    },
+    {
+      "text": "If you were single and dating, how would you prefer to meet a partner?",
+      "source": "https://yougov.com/en-us/articles/36300-dating-apps-poll-data",
+      "options": [
+        { "text": "Offline / in person", "percentage": 47 },
+        { "text": "Through a dating app", "percentage": 12 },
+        { "text": "No preference", "percentage": 25 },
+        { "text": "Not sure", "percentage": 16 }
+      ]
+    },
+    {
+      "text": "Do you think meeting someone from a dating app in person is generally safe?",
+      "source": "https://ssrs.com/insights/the-public-and-online-dating-in-2024/",
+      "options": [
+        { "text": "Safe", "percentage": 61 },
+        { "text": "Not safe", "percentage": 39 }
+      ]
+    }
+  ]
+},
+{
+  "id": "cheating-trust",
+  "title": "Where Do You Draw the Line?",
+  "description": "Compare your views on cheating, trust, and relationships with real survey data.",
+  "category": "relationships",
+  "emoji": "💔",
+  "questions": [
+    {
+      "text": "Have you ever been cheated on in a monogamous relationship?",
+      "source": "https://yougov.com/en-us/articles/52212-half-americans-say-been-cheated-on-one-third-say-been-the-cheater-relationships-poll",
+      "options": [
+        { "text": "Yes", "percentage": 54 },
+        { "text": "No", "percentage": 46 }
+      ]
+    },
+    {
+      "text": "Have you ever cheated on a partner?",
+      "source": "https://yougov.com/en-us/articles/52212-half-americans-say-been-cheated-on-one-third-say-been-the-cheater-relationships-poll",
+      "options": [
+        { "text": "Yes", "percentage": 33 },
+        { "text": "No", "percentage": 67 }
+      ]
+    },
+    {
+      "text": "Would you be okay with your partner having sexual activity with someone else?",
+      "source": "https://yougov.com/en-us/articles/52212-half-americans-say-been-cheated-on-one-third-say-been-the-cheater-relationships-poll",
+      "options": [
+        { "text": "No", "percentage": 74 },
+        { "text": "Depends", "percentage": 15 },
+        { "text": "Yes", "percentage": 4 },
+        { "text": "Not sure", "percentage": 7 }
+      ]
+    },
+    {
+      "text": "Does a secret emotional relationship online count as cheating?",
+      "source": "https://ifstudies.org/blog/what-counts-as-cheating-in-marriage-emotional-infidelity-in-a-national-sample",
+      "options": [
+        { "text": "Yes", "percentage": 76 },
+        { "text": "No", "percentage": 24 }
+      ]
+    },
+    {
+      "text": "If you discovered your partner had cheated, would you be glad you found out?",
+      "source": "https://yougov.com/en-us/articles/43605-how-many-americans-have-cheated-their-partner-poll",
+      "options": [
+        { "text": "Yes", "percentage": 81 },
+        { "text": "No", "percentage": 19 }
+      ]
+    }
+  ]
+},
+{
+  "id": "coffee",
+  "title": "How Much of a Coffee Person Are You?",
+  "description": "66% of Americans drink coffee every single day — more than any other beverage, including water.",
+  "emoji": "☕",
+  "category": "food",
+  "questions": [
+    {
+      "text": "How many cups of coffee do you drink on a typical day?",
+      "source": "https://news.gallup.com/poll/184388/americans-coffee-consumption-steady-few-cut-back.aspx",
+      "options": [
+        { "text": "None", "percentage": 36 },
+        { "text": "One cup", "percentage": 26 },
+        { "text": "Two cups", "percentage": 19 },
+        { "text": "Three cups", "percentage": 8 },
+        { "text": "Four or more cups", "percentage": 11 }
+      ]
+    },
+    {
+      "text": "Do you consider yourself addicted to coffee?",
+      "source": "https://news.gallup.com/poll/184388/americans-coffee-consumption-steady-few-cut-back.aspx",
+      "options": [
+        { "text": "Yes, I feel addicted to coffee", "percentage": 25 },
+        { "text": "No, I don't feel addicted", "percentage": 75 }
+      ]
+    },
+    {
+      "text": "When you drink coffee, do you prefer it hot or cold?",
+      "source": "https://www.ncausa.org/Portals/56/PDFs/Market%20Research/NCDT/2025%20NCDT/NCDT%202025%20Media%20Highlights%20FINAL.pdf",
+      "options": [
+        { "text": "Hot", "percentage": 78 },
+        { "text": "Cold or iced", "percentage": 16 },
+        { "text": "Frozen or blended", "percentage": 7 }
+      ]
+    },
+    {
+      "text": "Do you usually drink coffee with breakfast in the morning?",
+      "source": "https://www.ncausa.org/Newsroom/More-Americans-Drink-Coffee-Each-Day-Than-Any-Other-Beverage-Bottled-Water-Back-in-Second-Place",
+      "options": [
+        { "text": "Yes, coffee is part of my morning routine", "percentage": 83 },
+        { "text": "No, I don't have coffee with breakfast", "percentage": 17 }
+      ]
+    },
+    {
+      "text": "Do you want to cut back on how much coffee you drink?",
+      "source": "https://news.gallup.com/poll/184388/americans-coffee-consumption-steady-few-cut-back.aspx",
+      "options": [
+        { "text": "No, I'm happy with how much I drink", "percentage": 90 },
+        { "text": "Yes, I'd like to drink less", "percentage": 10 }
+      ]
+    }
+  ]
+},
+{
+  "id": "alcohol",
+  "title": "How Do You Drink?",
+  "description": "US alcohol consumption just hit its lowest level since 1958 — and for the first time, most Americans think even moderate drinking is bad for your health.",
+  "emoji": "🍺",
+  "category": "food",
+  "questions": [
+    {
+      "text": "Do you drink alcohol?",
+      "source": "https://news.gallup.com/poll/693362/drinking-rate-new-low-alcohol-concerns-surge.aspx",
+      "options": [
+        { "text": "Yes, I drink alcohol", "percentage": 54 },
+        { "text": "No, I don't drink alcohol", "percentage": 46 }
+      ]
+    },
+    {
+      "text": "Has your alcohol consumption changed over the past year?",
+      "source": "https://business.yougov.com/content/51424-one-third-of-americans-report-drinking-less-alcohol-in-the-past-year",
+      "options": [
+        { "text": "I drink about the same as before", "percentage": 59 },
+        { "text": "I drink less than I used to", "percentage": 33 },
+        { "text": "I drink more than I used to", "percentage": 8 }
+      ]
+    },
+    {
+      "text": "What is your favourite type of alcoholic drink?",
+      "source": "https://news.gallup.com/poll/509501/six-americans-drink-alcohol.aspx",
+      "options": [
+        { "text": "Beer", "percentage": 37 },
+        { "text": "Liquor or spirits", "percentage": 31 },
+        { "text": "Wine", "percentage": 29 },
+        { "text": "Something else", "percentage": 3 }
+      ]
+    },
+    {
+      "text": "Do you think drinking alcohol in moderation is bad for your health?",
+      "source": "https://news.gallup.com/poll/693362/drinking-rate-new-low-alcohol-concerns-surge.aspx",
+      "options": [
+        { "text": "Yes, even moderate drinking is bad for health", "percentage": 53 },
+        { "text": "No, moderate drinking is fine or even beneficial", "percentage": 47 }
+      ]
+    },
+    {
+      "text": "Have you ever had a binge drinking episode — 4 or more drinks within a couple of hours?",
+      "source": "https://www.apa.org/monitor/2025/01/sober-curious-alcohol-moderation",
+      "options": [
+        { "text": "Yes, I have done this at least once in the past month", "percentage": 25 },
+        { "text": "No, I haven't done this recently", "percentage": 75 }
+      ]
+    }
+  ]
+},
+{
+  "id": "gym",
+  "title": "Are You a Gym Person?",
+  "description": "68% of Americans have no gym membership — but is the gym the only way to stay fit?",
+  "emoji": "🏋️",
+  "category": "sports",
+  "questions": [
+    {
+      "text": "Do you currently have a gym or fitness club membership?",
+      "source": "https://yougov.com/en-us/articles/50057-would-americans-be-interested-in-hybrid-gym-plans-and-gamified-fitness-programs",
+      "options": [
+        { "text": "No, I don't have a gym membership", "percentage": 68 },
+        { "text": "Yes, I have an active gym membership", "percentage": 32 }
+      ]
+    },
+    {
+      "text": "How much effort do you put into taking care of your physical health?",
+      "source": "https://www.pewresearch.org/science/2026/04/07/americans-value-their-health-but-many-face-challenges-in-taking-care-of-it/",
+      "options": [
+        { "text": "A lot of effort", "percentage": 40 },
+        { "text": "Some effort", "percentage": 53 },
+        { "text": "No effort at all", "percentage": 7 }
+      ]
+    },
+    {
+      "text": "Do you regularly wear a smartwatch or fitness tracker?",
+      "source": "https://www.pewresearch.org/short-reads/2020/01/09/about-one-in-five-americans-use-a-smart-watch-or-fitness-tracker/",
+      "options": [
+        { "text": "Yes, I wear one regularly", "percentage": 21 },
+        { "text": "No, I don't use one", "percentage": 79 }
+      ]
+    },
+    {
+      "text": "Do you track your exercise — such as step count, calories burned, or workout logs?",
+      "source": "https://yougov.com/en-us/articles/49119-americans-health-tracking-habits-2024",
+      "options": [
+        { "text": "Yes, I track my exercise", "percentage": 35 },
+        { "text": "No, I don't track my exercise", "percentage": 65 }
+      ]
+    },
+    {
+      "text": "Would you be interested in a hybrid gym membership — combining limited gym visits with online classes at a lower cost?",
+      "source": "https://yougov.com/en-us/articles/50057-would-americans-be-interested-in-hybrid-gym-plans-and-gamified-fitness-programs",
+      "options": [
+        { "text": "Yes, that sounds appealing to me", "percentage": 34 },
+        { "text": "No, that doesn't interest me", "percentage": 66 }
+      ]
+    }
+  ]
+},
+{
+  "id": "money",
+  "title": "How Are You Doing With Money?",
+  "description": "47% of American credit card holders carry a balance month to month — are you one of them?",
+  "emoji": "💰",
+  "category": "lifestyle",
+  "questions": [
+    {
+      "text": "How knowledgeable do you feel about personal finances — things like saving, budgeting and investing?",
+      "source": "https://www.pewresearch.org/short-reads/2024/12/09/roughly-half-of-americans-are-knowledgeable-about-personal-finances/",
+      "options": [
+        { "text": "A great deal or fair amount — I feel confident", "percentage": 54 },
+        { "text": "Some — I know the basics", "percentage": 33 },
+        { "text": "Not much or nothing at all", "percentage": 13 }
+      ]
+    },
+    {
+      "text": "If you had an unexpected expense of $400, could you cover it using cash or savings without borrowing?",
+      "source": "https://www.federalreserve.gov/publications/2025-economic-well-being-of-us-households-in-2024-savings-and-investments.htm",
+      "options": [
+        { "text": "Yes, I could cover it with cash or savings", "percentage": 63 },
+        { "text": "No, I would need to borrow or sell something", "percentage": 37 }
+      ]
+    },
+    {
+      "text": "Do you carry a balance on your credit card from month to month?",
+      "source": "https://www.bankrate.com/credit-cards/news/credit-card-debt-report/",
+      "options": [
+        { "text": "Yes, I carry a credit card balance", "percentage": 47 },
+        { "text": "No, I pay my balance in full each month", "percentage": 53 }
+      ]
+    },
+    {
+      "text": "Do you have more in emergency savings than you do in credit card debt?",
+      "source": "https://www.bankrate.com/banking/savings/emergency-savings-report/",
+      "options": [
+        { "text": "Yes, my savings exceed my credit card debt", "percentage": 44 },
+        { "text": "No, my credit card debt exceeds my savings", "percentage": 29 },
+        { "text": "About equal or I have neither", "percentage": 27 }
+      ]
+    },
+    {
+      "text": "Do you think your personal financial situation will improve over the next year?",
+      "source": "https://www.bankrate.com/investing/financial-advisors/personal-finances-outlook-survey/",
+      "options": [
+        { "text": "Yes, I expect my finances to improve", "percentage": 44 },
+        { "text": "No, I don't expect improvement", "percentage": 56 }
+      ]
+    }
+  ]
+},
+{
+  "id": "lgbtq",
+  "title": "What Do You Think About LGBTQ+ Rights?",
+  "description": "Support for same-sex marriage has slipped from a peak of 71% — and fewer than 4 in 10 consider changing one's gender morally acceptable.",
+  "emoji": "🏳️‍🌈",
+  "category": "society",
+  "questions": [
+    {
+      "text": "Do you support same-sex marriage being legal?",
+      "source": "https://news.gallup.com/poll/710810/support-lgbtq-issues-remains-down-peak.aspx",
+      "options": [
+        { "text": "Yes, I support same-sex marriage", "percentage": 65 },
+        { "text": "No, I don't support it", "percentage": 35 }
+      ]
+    },
+    {
+      "text": "Do you consider changing one's gender to be morally acceptable?",
+      "source": "https://news.gallup.com/poll/710810/support-lgbtq-issues-remains-down-peak.aspx",
+      "options": [
+        { "text": "Yes, I find it morally acceptable", "percentage": 38 },
+        { "text": "No, I don't find it morally acceptable", "percentage": 62 }
+      ]
+    },
+    {
+      "text": "Do you think gay men experience a great deal of discrimination in society today?",
+      "source": "https://today.yougov.com/politics/articles/48025-what-americans-think-rights-lgbtq-people-discrimination-against-them-poll",
+      "options": [
+        { "text": "No, not a great deal", "percentage": 70 },
+        { "text": "Yes, a great deal", "percentage": 30 }
+      ]
+    },
+    {
+      "text": "Should LGBTQ people be protected from discrimination in jobs, housing and public services?",
+      "source": "https://prri.org/press-release/new-survey-finds-views-on-lgbtq-rights-differ-strongly-by-state-party-and-religious-tradition/",
+      "options": [
+        { "text": "Yes, they should have legal protections", "percentage": 75 },
+        { "text": "No, those protections aren't necessary", "percentage": 25 }
+      ]
+    },
+    {
+      "text": "Do you personally identify as LGBTQ+?",
+      "source": "https://news.gallup.com/poll/656708/lgbtq-identification-rises.aspx",
+      "options": [
+        { "text": "No, I identify as straight or heterosexual", "percentage": 86 },
+        { "text": "Yes, I identify as LGBTQ+", "percentage": 9 },
+        { "text": "Prefer not to say", "percentage": 5 }
+      ]
+    }
+  ]
+},
+{
+  "id": "soft-drinks",
+  "title": "Are You a Soda Person?",
+  "description": "61% of adults are actively trying to avoid soda — but nearly half still consume a sugary drink every single day.",
+  "emoji": "🥤",
+  "category": "food",
+  "questions": [
+    {
+      "text": "Are you actively trying to avoid soda in your diet?",
+      "source": "https://news.gallup.com/poll/184436/majority-americans-say-try-avoid-drinking-soda.aspx",
+      "options": [
+        { "text": "Yes, I actively try to avoid soda", "percentage": 61 },
+        { "text": "No, I drink soda without worrying about it", "percentage": 22 },
+        { "text": "I don't really think about it either way", "percentage": 13 }
+      ]
+    },
+    {
+      "text": "On a typical day, do you consume a sugary drink like soda, juice or an energy drink?",
+      "source": "https://www.cdc.gov/nutrition/php/data-research/sugar-sweetened-beverages.html",
+      "options": [
+        { "text": "Yes, I have at least one most days", "percentage": 49 },
+        { "text": "No, I avoid sugary drinks most days", "percentage": 51 }
+      ]
+    },
+    {
+      "text": "Do you think diet soda is bad for your health?",
+      "source": "https://today.yougov.com/health/articles/43105-which-foods-and-drinks-do-americans-think-are-bad",
+      "options": [
+        { "text": "Yes, diet soda is bad for you", "percentage": 61 },
+        { "text": "No, diet soda is not harmful", "percentage": 39 }
+      ]
+    },
+    {
+      "text": "Do you think sugar is generally bad for your health?",
+      "source": "https://today.yougov.com/health/articles/43105-which-foods-and-drinks-do-americans-think-are-bad",
+      "options": [
+        { "text": "Yes, sugar is detrimental to health", "percentage": 59 },
+        { "text": "No, sugar is not generally harmful", "percentage": 41 }
+      ]
+    },
+    {
+      "text": "Have you consumed a sports or energy drink in the past week?",
+      "source": "https://stacks.cdc.gov/view/cdc/31669",
+      "options": [
+        { "text": "Yes, I had at least one sports or energy drink", "percentage": 31 },
+        { "text": "No, I didn't have any", "percentage": 69 }
+      ]
+    }
+  ]
+},
+{
+  "id": "drinking-water",
+  "title": "How Do You Think About Your Water?",
+  "description": "Drinking water pollution has been the top environmental concern every year since Gallup first asked the question in 1989.",
+  "emoji": "💧",
+  "category": "lifestyle",
+  "questions": [
+    {
+      "text": "What is your primary source of drinking water?",
+      "source": "https://www.greenlodgingnews.com/vivreau-survey-reveals-americans-drinking-water-habits/",
+      "options": [
+        { "text": "Bottled water", "percentage": 34 },
+        { "text": "Filtered tap water", "percentage": 34 },
+        { "text": "Unfiltered tap water", "percentage": 25 },
+        { "text": "Something else", "percentage": 7 }
+      ]
+    },
+    {
+      "text": "Do you worry a great deal about the pollution of drinking water?",
+      "source": "https://news.gallup.com/poll/643850/seven-key-gallup-findings-environment-earth-day.aspx",
+      "options": [
+        { "text": "Yes, I worry a great deal", "percentage": 56 },
+        { "text": "No, I don't worry that much", "percentage": 44 }
+      ]
+    },
+    {
+      "text": "Do you drink bottled water on a weekly basis?",
+      "source": "https://www.aol.com/lifestyle/bottled-water-brand-americans-reach-095900904.html",
+      "options": [
+        { "text": "Yes, I drink bottled water most weeks", "percentage": 52 },
+        { "text": "No, I rarely or never drink bottled water", "percentage": 48 }
+      ]
+    },
+    {
+      "text": "Do you regularly carry a reusable water bottle?",
+      "source": "https://www.greenlodgingnews.com/vivreau-survey-reveals-americans-drinking-water-habits/",
+      "options": [
+        { "text": "Yes, I carry one regularly", "percentage": 57 },
+        { "text": "No, I don't carry one", "percentage": 43 }
+      ]
+    },
+    {
+      "text": "Are you planning to make a conscious effort to conserve water in the next year?",
+      "source": "https://yougov.com/en-us/articles/49556-10-key-takeaways-on-american-attitudes-towards-sustainability-in-2024",
+      "options": [
+        { "text": "Yes, I plan to conserve water", "percentage": 30 },
+        { "text": "No, it's not a priority for me", "percentage": 70 }
+      ]
+    }
+  ]
+},
+{
+  "id": "injury-safety",
+  "title": "How Safe Are You on the Road?",
+  "description": "78% of Americans say cellphone distraction is a major problem on their roads — and nearly half think driving has gotten worse in recent years.",
+  "emoji": "🩹",
+  "category": "lifestyle",
+  "questions": [
+    {
+      "text": "Compared with five years ago, do you think people in your community are driving more or less safely?",
+      "source": "https://www.pewresearch.org/short-reads/2024/11/12/many-americans-perceive-a-rise-in-dangerous-driving-78-see-cellphone-distraction-as-major-problem/",
+      "options": [
+        { "text": "Less safely than before", "percentage": 49 },
+        { "text": "About the same as before", "percentage": 35 },
+        { "text": "More safely than before", "percentage": 9 },
+        { "text": "Not sure", "percentage": 7 }
+      ]
+    },
+    {
+      "text": "What is your biggest personal concern about road safety?",
+      "source": "https://aaafoundation.org/research/2024-traffic-safety-culture-index/",
+      "options": [
+        { "text": "Distracted driving", "percentage": 24 },
+        { "text": "Speeding", "percentage": 16 },
+        { "text": "Impaired driving", "percentage": 14 },
+        { "text": "Aggressive driving", "percentage": 11 },
+        { "text": "Something else", "percentage": 35 }
+      ]
+    },
+    {
+      "text": "Do you always wear your seat belt when driving or riding in a car?",
+      "source": "https://www.nhtsa.gov/book/countermeasures-that-work/seat-belts-and-child-restraints",
+      "options": [
+        { "text": "Yes, always", "percentage": 92 },
+        { "text": "No, not always", "percentage": 8 }
+      ]
+    },
+    {
+      "text": "Have you read a text message while driving in the past month?",
+      "source": "https://aaafoundation.org/research/2024-traffic-safety-culture-index/",
+      "options": [
+        { "text": "No, I never do this", "percentage": 63 },
+        { "text": "Yes, I have", "percentage": 37 }
+      ]
+    },
+    {
+      "text": "Have you ever suffered a concussion?",
+      "source": "https://www.npr.org/sections/health-shots/2016/05/31/479750268/poll-nearly-1-in-4-americans-report-having-had-a-concussion",
+      "options": [
+        { "text": "No, never", "percentage": 77 },
+        { "text": "Yes, at some point", "percentage": 23 }
+      ]
+    }
+  ]
+},
+{
+  "id": "streaming-tv",
+  "title": "What Kind of Viewer Are You?",
+  "description": "Streaming has overtaken cable — 83% of adults now use it, while only 36% still subscribe to cable or satellite.",
+  "emoji": "📺",
+  "category": "lifestyle",
+  "questions": [
+    {
+      "text": "How would you describe your use of streaming services like Netflix, Disney+ or Amazon Prime?",
+      "source": "https://www.pewresearch.org/short-reads/2025/07/01/83-of-us-adults-use-streaming-services-far-fewer-subscribe-to-cable-or-satellite-tv/",
+      "options": [
+        { "text": "I currently use streaming services", "percentage": 83 },
+        { "text": "I used them in the past but not now", "percentage": 7 },
+        { "text": "I have never used streaming services", "percentage": 10 }
+      ]
+    },
+    {
+      "text": "Have you made any changes to your streaming subscriptions in the past six months?",
+      "source": "https://yougov.com/en-us/articles/53008-what-drives-americans-streaming-choices-in-2025",
+      "options": [
+        { "text": "No change — kept the same subscriptions", "percentage": 38 },
+        { "text": "Signed up for a new service", "percentage": 16 },
+        { "text": "Cancelled an existing service", "percentage": 16 },
+        { "text": "Both signed up for and cancelled services", "percentage": 17 },
+        { "text": "I don't use streaming services", "percentage": 10 }
+      ]
+    },
+    {
+      "text": "Do you currently subscribe to cable or satellite TV?",
+      "source": "https://www.pewresearch.org/short-reads/2025/07/01/83-of-us-adults-use-streaming-services-far-fewer-subscribe-to-cable-or-satellite-tv/",
+      "options": [
+        { "text": "No, I don't have cable or satellite", "percentage": 64 },
+        { "text": "Yes, I still subscribe to cable or satellite", "percentage": 36 }
+      ]
+    },
+    {
+      "text": "Do you share a streaming service account with someone outside your household?",
+      "source": "https://www.ipsos.com/en-us/news-polls/american-tv-viewing-habits-2021",
+      "options": [
+        { "text": "No, I don't share my account", "percentage": 71 },
+        { "text": "Yes, I share with someone outside my household", "percentage": 29 }
+      ]
+    },
+    {
+      "text": "Do you check your phone while watching a movie or TV show at home?",
+      "source": "https://yougov.com/en-us/articles/54393-three-quarters-of-americans-at-least-sometimes-use-other-devices-while-watching-movies-or-tv",
+      "options": [
+        { "text": "Yes, I check my phone at least once", "percentage": 76 },
+        { "text": "No, I keep my phone away while watching", "percentage": 24 }
+      ]
+    }
+  ]
+},
+{
+  "id": "social-media",
+  "title": "How Does Social Media Make You Feel?",
+  "description": "Half of adults cut back on social media in 2025 — but 62% still get anxious without their phone.",
+  "emoji": "📱",
+  "category": "tech",
+  "questions": [
+    {
+      "text": "Overall, do you think social media has a positive or negative impact on your own mental health?",
+      "source": "https://www.globenewswire.com/news-release/2025/08/06/3128443/0/en/APA-Polling-Shows-Half-of-Adults-Have-Cut-Back-on-Social-Media-Usage-in-2025.html",
+      "options": [
+        { "text": "Neutral — it doesn't really affect my mental health", "percentage": 44 },
+        { "text": "Negative — it does more harm than good for me", "percentage": 32 },
+        { "text": "Positive — it does more good than harm for me", "percentage": 24 }
+      ]
+    },
+    {
+      "text": "How often do you use your phone while watching TV or a movie at home?",
+      "source": "https://yougov.com/en-us/articles/54393-three-quarters-of-americans-at-least-sometimes-use-other-devices-while-watching-movies-or-tv",
+      "options": [
+        { "text": "Always", "percentage": 12 },
+        { "text": "Often", "percentage": 33 },
+        { "text": "Sometimes", "percentage": 31 },
+        { "text": "Never", "percentage": 24 }
+      ]
+    },
+    {
+      "text": "Have you actively tried to limit your social media usage this year?",
+      "source": "https://www.globenewswire.com/news-release/2025/08/06/3128443/0/en/APA-Polling-Shows-Half-of-Adults-Have-Cut-Back-on-Social-Media-Usage-in-2025.html",
+      "options": [
+        { "text": "Yes, I have actively limited my usage", "percentage": 50 },
+        { "text": "No, I haven't tried to cut back", "percentage": 50 }
+      ]
+    },
+    {
+      "text": "Do you regularly get news from Facebook?",
+      "source": "https://www.pewresearch.org/journalism/fact-sheet/social-media-and-news-fact-sheet/",
+      "options": [
+        { "text": "Yes, I regularly get news from Facebook", "percentage": 38 },
+        { "text": "No, I don't use Facebook for news", "percentage": 62 }
+      ]
+    },
+    {
+      "text": "Do you feel anxious when you don't have access to your phone?",
+      "source": "https://www.globenewswire.com/news-release/2025/08/06/3128443/0/en/APA-Polling-Shows-Half-of-Adults-Have-Cut-Back-on-Social-Media-Usage-in-2025.html",
+      "options": [
+        { "text": "Yes, I feel anxious without my phone", "percentage": 62 },
+        { "text": "No, I don't feel anxious without it", "percentage": 38 }
+      ]
+    }
+  ]
+},
+{
+  "id": "superstitions",
+  "title": "Do You Believe in the Supernatural?",
+  "description": "Three-quarters of Americans hold at least one paranormal belief — and 39% believe in ghosts.",
+  "emoji": "👻",
+  "category": "personality",
+  "questions": [
+    {
+      "text": "How superstitious are you?",
+      "source": "https://news.gallup.com/poll/2440/one-four-americans-superstitious.aspx",
+      "options": [
+        { "text": "Not superstitious at all", "percentage": 75 },
+        { "text": "Somewhat superstitious", "percentage": 24 },
+        { "text": "Very superstitious", "percentage": 1 }
+      ]
+    },
+    {
+      "text": "Do you believe in ghosts?",
+      "source": "https://www.ipsos.com/en-us/many-americans-believe-supernatural-ufos",
+      "options": [
+        { "text": "No, I don't believe in ghosts", "percentage": 61 },
+        { "text": "Yes, I believe in ghosts", "percentage": 39 }
+      ]
+    },
+    {
+      "text": "Do you believe in UFOs — that unidentified flying objects are real?",
+      "source": "https://www.ipsos.com/en-us/many-americans-believe-supernatural-ufos",
+      "options": [
+        { "text": "Yes, I believe UFOs are real", "percentage": 42 },
+        { "text": "No, I don't believe in UFOs", "percentage": 58 }
+      ]
+    },
+    {
+      "text": "Have you ever had a paranormal experience — something you couldn't explain?",
+      "source": "https://today.yougov.com/society/articles/44143-americans-describe-paranormal-encounters-poll",
+      "options": [
+        { "text": "Yes, I've had at least one paranormal experience", "percentage": 67 },
+        { "text": "No, I've never had a paranormal experience", "percentage": 33 }
+      ]
+    },
+    {
+      "text": "Have you ever woken up feeling that a strange presence was in the room with you?",
+      "source": "https://www.ipsos.com/en-us/many-americans-believe-supernatural-ufos",
+      "options": [
+        { "text": "Yes, I've had that experience", "percentage": 28 },
+        { "text": "No, that's never happened to me", "percentage": 72 }
+      ]
+    }
+  ]
+},
+{
+  "id": "trust-strangers",
+  "title": "How Much Do You Trust People?",
+  "description": "Only 34% of Americans say most people can be trusted — down from 46% in 1972.",
+  "emoji": "🤝",
+  "category": "personality",
+  "questions": [
+    {
+      "text": "When you first meet someone, what is your default approach?",
+      "source": "https://www.pewresearch.org/politics/2019/07/22/the-state-of-personal-trust/",
+      "options": [
+        { "text": "I don't trust them until I get to know them better", "percentage": 53 },
+        { "text": "I trust them right away until given reason to doubt", "percentage": 46 }
+      ]
+    },
+    {
+      "text": "How much do you trust the people in your neighbourhood?",
+      "source": "https://www.pewresearch.org/short-reads/2025/05/08/how-connected-do-americans-feel-to-their-neighbors/",
+      "options": [
+        { "text": "All or most of them", "percentage": 44 },
+        { "text": "Some of them", "percentage": 46 },
+        { "text": "None of them", "percentage": 9 }
+      ]
+    },
+    {
+      "text": "How many of your neighbours do you actually know?",
+      "source": "https://www.pewresearch.org/short-reads/2025/05/08/how-connected-do-americans-feel-to-their-neighbors/",
+      "options": [
+        { "text": "All or most of them", "percentage": 26 },
+        { "text": "Only some of them", "percentage": 62 },
+        { "text": "None of them", "percentage": 12 }
+      ]
+    },
+    {
+      "text": "Generally speaking, do you think most people can be trusted?",
+      "source": "https://gss.norc.org/",
+      "options": [
+        { "text": "Yes, most people can be trusted", "percentage": 34 },
+        { "text": "No, you can't be too careful with people", "percentage": 66 }
+      ]
+    },
+    {
+      "text": "Do you trust medical doctors to give you honest and ethical advice?",
+      "source": "https://news.gallup.com/poll/655106/americans-ratings-professions-stay-historically-low.aspx",
+      "options": [
+        { "text": "Yes, I trust doctors' honesty and ethics", "percentage": 53 },
+        { "text": "No, I don't fully trust their honesty and ethics", "percentage": 47 }
+      ]
+    }
+  ]
+},
+{
+  "id": "religion-faith",
+  "title": "How Religious Are You?",
+  "description": "Almost half of Americans consider themselves religious — but only 31% still attend services regularly.",
+  "emoji": "🙏",
+  "category": "lifestyle",
+  "questions": [
+    {
+      "text": "How would you describe yourself when it comes to religion?",
+      "source": "https://news.gallup.com/poll/511133/identify-religious-spiritual.aspx",
+      "options": [
+        { "text": "Religious", "percentage": 47 },
+        { "text": "Spiritual but not religious", "percentage": 33 },
+        { "text": "Neither religious nor spiritual", "percentage": 18 }
+      ]
+    },
+    {
+      "text": "What best describes your religious identity?",
+      "source": "https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/",
+      "options": [
+        { "text": "Protestant or other Christian", "percentage": 43 },
+        { "text": "Catholic", "percentage": 19 },
+        { "text": "Non-Christian religion", "percentage": 6 },
+        { "text": "No religious affiliation", "percentage": 28 }
+      ]
+    },
+    {
+      "text": "How important is religion in your personal life?",
+      "source": "https://prri.org/press-release/survey-church-attendance-importance-of-religion-declines-among-americans-overall-yet-regular-churchgoers-largely-satisfied-with-church-experiences/",
+      "options": [
+        { "text": "The most important thing in my life", "percentage": 16 },
+        { "text": "One of the most important things", "percentage": 29 },
+        { "text": "Not among the most important things", "percentage": 55 }
+      ]
+    },
+    {
+      "text": "Did you attend religious services regularly when growing up?",
+      "source": "https://news.gallup.com/poll/358364/religious-americans.aspx",
+      "options": [
+        { "text": "Yes, I attended regularly growing up", "percentage": 67 },
+        { "text": "No, I didn't attend regularly", "percentage": 33 }
+      ]
+    },
+    {
+      "text": "Do you currently attend religious services regularly?",
+      "source": "https://news.gallup.com/poll/358364/religious-americans.aspx",
+      "options": [
+        { "text": "Yes, I attend regularly today", "percentage": 31 },
+        { "text": "No, I don't attend regularly today", "percentage": 69 }
       ]
     }
   ]

@@ -35,15 +35,21 @@ def generate_quiz(topic: str) -> dict:
 Here are real web pages about "{topic}":
 
 {sources_context}
+Use ONLY the provided sources below.
+Do not use memory.
+Do not invent URLs.
+Do not invent percentages.
 
-Generate exactly 5 questions using ONLY statistics from the source and content above.
-Each question should ask about the user's behaviour, experience, or opinions.
-The answer option and percentage should corresponds to a real statistic exactly from the source content, never make up answers.
-Each question should be linked to a specific source URL from above, and the statistic must be directly supported by the content of that source, never make up the stats.
-If the source does not contain an exact percentage figure (e.g. "53%", "1 in 3"), skip that question entirely and move to the next available statistic.
-Use at least 3 sources for the 5 questions.
-Never include the answer option with 0%.
-Never use demographic qualifiers like age, gender, or location as answer options.
+Rules:
+- Generate exactly 5 questions.
+- Use at least 3 different source URLs.
+- Every question must be based on a statistic found in the sources.
+- Percentages must sum to exactly 100.
+- You may use binary complement: if source says 38% Yes, you may create No = 62%.
+- Do not invent missing categories.
+- Each question must ask about personal behaviour, preference, habit, or opinion.
+- Each question must be unique.
+- Return valid JSON only.
 
 
 Respond ONLY with valid JSON:
@@ -113,6 +119,7 @@ Your job:
 - Use informal language, contractions, keep it conversational
 - If any of the user's answers suggest a pattern that could clearly benefit from a simple action, include one specific, concrete suggestion at the end
 - Try to provide facts and stats to support your suggestion
+- Don't exceed 70 words in total. Be concise.
 """
             },
             {

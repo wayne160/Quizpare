@@ -1,7 +1,6 @@
 const CATEGORIES = [
   { id: 'sports',        emoji: '🏀', label: 'Sports' },
   { id: 'music',         emoji: '🎵', label: 'Music' },
-  { id: 'popculture',    emoji: '🎬', label: 'Pop Culture' },
   { id: 'personality',   emoji: '🧠', label: 'Personality' },
   { id: 'food',          emoji: '🍕', label: 'Food & Drink' },
   { id: 'travel',        emoji: '✈️', label: 'Travel' },
